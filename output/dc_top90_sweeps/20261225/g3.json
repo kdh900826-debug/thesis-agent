@@ -1,0 +1,774 @@
+{
+ "group": "g3",
+ "checked_at": "2026-12-25",
+ "window": [
+  "2026-10-30",
+  "2026-12-25"
+ ],
+ "projects": [
+  {
+   "id": "p31",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": "X",
+   "status_ko": "2026-12-25 기준: 10/30 이후 신규 정보 찾지 못함(검색 2회). Cass 카운티 12개월 중단, Gage 카운티 9/16 12개월 중단 의결 보도(애그리게이터 1곳)가 마지막 확인 사실.",
+   "holds": [
+    "Cass 카운티 데이터센터 허가 12개월 중단(2026-08-11 의결)",
+    "Gage 카운티 특별사용허가 승인 12개월 중단(9/16 의결 보도, 추적 자료 1곳)",
+    "Otoe 카운티 유사 사업 일시 중단(보도)",
+    "Nehawka 마을 데이터센터 금지(2026-08-27)"
+   ],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "두 카운티 동결로 부지 확정 불투명",
+    "questions": [
+     "Gage 9/16 12개월 중단이 회의록·지역 언론으로 확인되나?",
+     "Cass 카운티 규제안(데이터센터 규칙)이 채택됐나?",
+     "Google 공식 확인·토지 매입 전환이 있었나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "Gage 최종 의결?",
+      "a": "아직 — 9/16 12개월 의결을 적은 추적 자료 1곳 외 확인 없음"
+     },
+     {
+      "q": "Cass 규제안 통과?",
+      "a": "아직"
+     },
+     {
+      "q": "Google 확인·매입?",
+      "a": "아직"
+     },
+     {
+      "q": "단계 X 후보 확인?",
+      "a": "Cass 중단은 확인됨, 최종 부지 미공개 — 후보 유지"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "GOOGL"
+   ],
+   "data_issues": []
+  },
+  {
+   "id": "p32",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "X",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: Nscale이 12/9부터 Monarch 공사를 단계적으로 줄이고 일시 중단. 회사는 자금이 다 확보되지 않았다며 2027년 1분기 자금 마감 뒤 재개하겠다고 설명(보도). 안전·규정 준수 인력은 남음. 취소나 부지 매각 발표는 없음.",
+   "holds": [
+    "자금 조달 미마감으로 공사 단계적 중단(2026-12-09부터, 재개 목표는 2027년 1분기 자금 마감 뒤)",
+    "주 환경당국(WVDEP) 대기 허가 — '예비 판단' 보도와 '허가를 받았다'는 서술이 엇갈려 최종 발급 미확인"
+   ],
+   "events": [
+    {
+     "date": "2026-12-09",
+     "kind": "중단",
+     "title_ko": "Nscale, Monarch 1단계 공사도 단계적 일시 중단 — 자금 마감 대기",
+     "detail_ko": [
+      "12/9부터 공사를 단계적으로 줄이고 있다. 연휴 휴무가 원래 계획돼 있어 즉시 전면 정지는 아니라고 회사가 설명했다.",
+      "회사는 2027년 1분기에 새 자금 조달을 마감할 것으로 기대하지만 시장 여건 때문에 시간이 더 걸린다고 밝혔다.",
+      "Nscale은 상장을 내년으로 미뤘다. 1단계 약 1.38GW 중 약 3분의 1이 Anthropic 몫으로 예정돼 있었다고 보도됐다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Construction Dive",
+       "u": "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/"
+      },
+      {
+       "t": "TechCrunch",
+       "u": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "자금 미마감으로 공사 중단 — 재개되면 '공사 중'으로 되돌림. 마이크로소프트 의향서 이탈 보도와 대기 허가 상태도 확인 필요",
+    "questions": [
+     "2027년 1분기에 자금 조달이 마감되고 공사가 재개됐나?",
+     "WVDEP 대기허가가 최종 발급됐나(의견수렴 마감일 표기 오류로 재공고가 있었나)?",
+     "Anthropic 계약이 유지되나(지연 시 해지 가능하다는 보도)?",
+     "마이크로소프트의 1.35GW 의향서 이탈 보도가 회사 문서나 다른 매체로 확인되나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "WVDEP 완결 판정·초안?",
+      "a": "부분 — 11/27 보도에 주 당국이 신청이 요건을 충족한다고 예비 판단했다는 내용(검색 요약, 원문 403). 최종 발급 미확인"
+     },
+     {
+      "q": "시정명령 해제·공사 진척?",
+      "a": "해제 여부 아직. 공사는 12/9부터 단계적 중단"
+     },
+     {
+      "q": "Microsoft MOU 본계약?",
+      "a": "본계약 아님 — Bloomberg(11/5, 2차 인용)는 마이크로소프트가 1.35GW 의향서에서 빠졌다고 보도. 회사 공식 발표 없음"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "MSFT"
+   ],
+   "data_issues": [
+    "단계 '불확실'은 공사 일시 중단(회사 확인, 언론 2곳)을 기준으로 적었다. 회사는 취소가 아니라 '일시' 중단이라고 설명하며, 재개가 확인되면 '공사 중'으로 되돌린다.",
+    "대기 허가는 '받았다'는 서술과 11/27 '예비 판단' 보도가 함께 있어 최종 발급 여부를 확인하지 못함.",
+    "고객 표기가 마이크로소프트(1.35GW 의향서)에서 Anthropic 중심으로 바뀜 — 의향서 이탈은 보도만 있음.",
+    "사업비 표기가 310억 달러와 692억 달러로 엇갈림."
+   ]
+  },
+  {
+   "id": "p33",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 루이지애나 PSC가 12/16 Entergy의 추가 가스발전소 7기(약 5.2~5.3GW)를 4대1로 승인. 토지 소유주 등이 승인 절차를 멈춰 달라고 주 법원에 신청했으며 결정은 확인하지 못함.",
+   "holds": [
+    "PSC 신속심사 정책 위헌 소송과 가처분 신청(19th JDC) — 결과 미확인",
+    "Lincoln Parish 500kV 송전선 토지 권리 소송(Entergy 대 토지 소유주)"
+   ],
+   "events": [
+    {
+     "date": "2026-12-16",
+     "kind": "소송",
+     "title_ko": "PSC 승인 절차에 대한 토지 소유주 가처분 신청(주 법원)",
+     "detail_ko": [
+      "Earthjustice 발표에 따르면 토지 소유주들이 19th 사법지구 법원에 가처분을 신청. 주지사의 신속 처리 정책 위헌 소송과 연결된 것.",
+      "법원 결정은 확인하지 못함. PSC는 토지 소유주의 절차 참가 요청을 거부했다고 함(당사자 단체 주장)."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Earthjustice 보도자료(소송 당사자 측)",
+       "u": "https://earthjustice.org/press/2026/louisiana-public-service-commission-approves-7-more-gas-plants-for-meta-data-center-leaving-louisianans-to-bear-the-consequences"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "발전소 승인 완료. 남은 것은 법원 가처분·송전선·첫 건물 가동 시점",
+    "questions": [
+     "19th 사법지구 법원의 가처분 결정은?",
+     "500kV 송전선 준공(2026년 12월 목표)과 Lincoln Parish 토지 소송 결과는?",
+     "첫 건물 가동(전력 공급) 시점이 공식화됐나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "PSC가 7기를 승인했나?",
+      "a": "예 — 2026-12-16 4대1 승인(예정일 11/18보다 늦게 표결)"
+     },
+     {
+      "q": "500kV 송전선 준공?",
+      "a": "아직 — 확인 자료 없음. Lincoln Parish 토지 소송 계류 보도(11/12)"
+     },
+     {
+      "q": "첫 건물 가동 시점 공식화?",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "META",
+    "ETR"
+   ],
+   "data_issues": [
+    "표결일이 11/18과 12월로 엇갈렸던 것은 12/16 표결로 정리됨.",
+    "위원회 승인 문서 원문은 열지 못함(언론·당사자 보도자료 기준)."
+   ]
+  },
+  {
+   "id": "p34",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "X",
+   "stage_now": "X",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 10/30 이후 신규 정보 찾지 못함(검색 1회). Socorro 카운티 1년 모라토리엄(6/9)이 유효하며 카운티는 8월 무렵 15명 자문위원회를 구성(날짜 미확인).",
+   "holds": [
+    "Socorro 카운티 데이터센터 1년 모라토리엄(2026-06-09 의결, 약 2027-06까지)"
+   ],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "모라토리엄으로 묶임",
+    "questions": [
+     "Green Data 또는 New Mexico Tech가 사업 철회를 공식화했나(NM Tech가 계획을 접었다는 검색 요약 확인)?",
+     "자문위원회 규제안과 모라토리엄 만료일은?"
+    ],
+    "next_check": "2027-06-09",
+    "answered": [
+     {
+      "q": "철회 공식화?",
+      "a": "아직 — NM Tech가 계획을 접었다는 검색 요약이 있으나 출처·날짜를 확인하지 못함"
+     },
+     {
+      "q": "자문위원회 규제안?",
+      "a": "아직 — 위원 15명 임명까지만 확인"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "검색 요약에 'New Mexico Tech가 이후 계획을 접었다'는 문장이 있었으나 어느 기사인지 특정 못함(GovTech 5/26·Albuquerque Journal 10/23 원문에는 없음, nmt.edu 페이지 404). 확인되면 C 후보 — 지금은 단계 후보로 올리지 않음"
+   ]
+  },
+  {
+   "id": "p35",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "2",
+   "stage_now": "2",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 10/30 이후 신규 정보 찾지 못함(Tract 묶음 검색 1회, p39와 공용). Buckeye 2,069에이커 단지는 계획 상태.",
+   "holds": [],
+   "events": [],
+   "followup": null,
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p36",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 10/30 이후 신규 정보 찾지 못함(검색 2회). 검색에 잡힌 최신 자료는 6월(토지 매입 마감 연장 요청)까지이며 소송 결과·연장 승인은 확인하지 못함.",
+   "holds": [
+    "Preserve Our Yorkville & Community LLC 소송(Kendall 카운티 법원, Pilmer 판사)"
+   ],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "소송·토지 매입 마감 연장·전력 배정 미결",
+    "questions": [
+     "Bryan 소송 합의가 확정(취하)됐나?",
+     "Preserve Our Yorkville 소송의 다음 심리·결정은?",
+     "토지 매입 마감 18개월 연장이 승인됐나, ComEd 전력 배정·임차인은?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "Bryan 소송 기각?",
+      "a": "아직"
+     },
+     {
+      "q": "Preserve Our Yorkville 심리?",
+      "a": "아직 — 7/24 기일 이후 자료 없음"
+     },
+     {
+      "q": "ComEd·임차인?",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p37",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": "2",
+   "status_ko": "2026-12-25 기준: 3/19 시의회가 병합·용도 변경·예비 개발계획을 8대1로 승인했고, 5/18 주민 단체가 승인 무효 소송을 Will 카운티 법원에 냄(뒤늦게 확인). 10/30 이후 토지 매입 종결·건축허가·소송 진척은 찾지 못함.",
+   "holds": [
+    "Joliet Residents For Responsible Growth의 승인 무효 소송(Will 카운티 순회법원, 2026-05-18 제기) — 결과 미확인"
+   ],
+   "events": [
+    {
+     "date": "2026-05-18",
+     "kind": "소송",
+     "title_ko": "주민 단체, Joliet Technology Center 승인 무효 소송 제기(뒤늦게 확인)",
+     "detail_ko": [
+      "원고는 Joliet Residents For Responsible Growth와 개인 3명, 피고는 Joliet 시·PowerHouse Hillwood Holding·HW Technology Park Development·American Real Estate Partners.",
+      "공고에 데이터센터 용도를 밝히지 않았다는 점, 공개회의법·절차 문제, 이해충돌 등을 주장하며 시의회 승인을 무효로 해 달라고 요청(원고 주장)."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Shaw Local Herald-News (2026-05-26)",
+       "u": "https://www.shawlocal.com/the-herald-news/2026/05/26/lawsuit-challenges-zoning-approval-process-for-joliet-data-center/"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "승인 무효 소송 계류, 토지 매입·건축허가 미확인",
+    "questions": [
+     "승인 무효 소송의 심리·결정은?",
+     "토지 매입 종결과 최종 개발계획·건축허가가 진행됐나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "토지 매입 종결?",
+      "a": "아직 — 시 문서상 종결 통지 양식 언급이 검색에 있으나 날짜·실행 확인 못함"
+     },
+     {
+      "q": "건축허가 일정?",
+      "a": "아직"
+     },
+     {
+      "q": "주민 소송 제기?",
+      "a": "예 — 2026-05-18 Will 카운티 법원"
+     },
+     {
+      "q": "단계 3 → 2 확인?",
+      "a": "3/19 승인은 서로 다른 매체 2곳 이상(Shaw Local·The Real Deal·Bisnow)으로 확인. 다만 '예비' 개발계획 단계이고 소송 계류 — 후보 유지"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "소송은 2026-05-18 Will 카운티 순회법원에 제기된 것으로 확인(앞서 날짜·법원 미확인으로 적은 건)."
+   ]
+  },
+  {
+   "id": "p38",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 10/30 이후 프로젝트 고유 신규 정보 찾지 못함(검색 1회). 주 차원에서 TCEQ 인허가 심사가 재개됐고(11/17 보도) ERCOT가 감사 통과 기본 부하의 연결 승인을 재개(12/18 공지, 보도). 이 캠퍼스가 감사에서 어느 분류인지는 공개되지 않음. 첫 전력 공급 시점은 2026-05와 2027년 1분기 표기가 엇갈림.",
+   "holds": [
+    "Batch Zero 분류(기본/검토/탈락) 미공개",
+    "1/19 취임하는 새 주지사의 데이터센터 승인 중단 공약"
+   ],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "첫 전력 공급 시점 불일치, 감사 분류·새 주지사 중단 공약 영향",
+    "questions": [
+     "첫 건물 전력 공급·가동이 회사 또는 ERCOT/Oncor 자료로 확인되나?",
+     "이 캠퍼스가 ERCOT 기본 부하로 통과했나, 새 주지사의 중단 조치가 적용되나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "2027년 1분기 확인?",
+      "a": "아직 — 2차 목록만"
+     },
+     {
+      "q": "ERCOT 감사·TCEQ 중단 적용?",
+      "a": "TCEQ 심사는 재개. 감사 분류는 이름 비공개로 확인 불가"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "Cleanview 캠퍼스 페이지는 공사 중, DatacenterMap은 계획으로 표기해 착공 근거를 다시 확인할 필요가 있음."
+   ]
+  },
+  {
+   "id": "p39",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 10/30 이후 신규 정보 찾지 못함(p35와 공용 검색). Pole Canyon(844에이커)은 계획 상태, 첫 공사 2028년 목표 표기.",
+   "holds": [],
+   "events": [],
+   "followup": null,
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p40",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 10/30 이후 신규 정보 찾지 못함(검색 2회). 8/26 중간항소법원 각하 뒤 단체들이 주 대법원에 가겠다고 한 것까지 확인. 대기허가는 유효.",
+   "holds": [
+    "대기허가 항소 — 주 대법원 접수 여부 미확인"
+   ],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "대기허가 소송의 결론 미정",
+    "questions": [
+     "단체들이 WV 대법원에 접수했나(30일 기한과의 관계 포함), 일정은?",
+     "Fundamental Data가 부지 공사를 시작했나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "대법원 접수?",
+      "a": "아직 — 10/31 자료도 '가겠다'는 계획만"
+     },
+     {
+      "q": "착공?",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p41",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: IREN 11/5 분기 실적 자료는 Kiowa를 '초기 개발 작업' 단계로만 적는다(일정·용량 없음). 오클라호마 규제위원회(OCC)는 11/5 전력회사 PSO의 대형 전력 사용자 요금 등급을 승인하되, 전력을 어떻게 조달할지는 더 연구한 뒤 정하기로 했다(보도 1곳). 카운티의 세금 감면 지구(TID) 재표결은 확인하지 못했다.",
+   "holds": [
+    "Pittsburg 카운티 세금 감면 지구(재산세 85% 감면) 6/22 보류 뒤 재협상 미결",
+    "PSO 대형부하 요금의 전력 조달 방식 미확정(OCC 추가 연구)",
+    "오클라호마 SB 259(11/1 시행일): 지하수 사용 허가를 직접 받으려는 데이터센터는 지하수로 증발냉각을 할 수 없음 — Kiowa 냉각 설계에 미치는 영향은 미확인"
+   ],
+   "events": [
+    {
+     "date": "2026-11-05",
+     "kind": "전력",
+     "title_ko": "오클라호마 OCC, PSO 대형부하 요금 등급 승인 — 전력 조달 방식은 추가 연구",
+     "detail_ko": [
+      "PSO 일반 요금 사건(PUD2025-000075, 명령 761871)에서 요금 인상 3.55%는 2대1로 통과했다.",
+      "대형 전력 사용자 요금 등급은 위원 전원이 동의했지만, 사용자가 직접 발전할지·PSO가 공급할지·섞을지는 더 연구한 뒤 정한다.",
+      "언론 1곳 보도(GCN)이고, 명령 원문은 확인하지 못했다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "GCN",
+       "u": "https://gcn.com/oklahoma-regulators-approve-pso-rate-hike/23300/"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-11-05",
+     "kind": "기타",
+     "title_ko": "IREN FY27 1분기 자료: Kiowa '초기 개발 작업'",
+     "detail_ko": [
+      "실적 보도자료(8-K 99.1)에 'Sweetwater 2·Kiowa·Bundey 초기 개발 작업'이라는 한 줄만 있고 Kiowa의 전력 일정·용량은 적지 않음."
+     ],
+     "grade": 1,
+     "src": [
+      {
+       "t": "SEC 8-K 99.1 IREN Q1 FY27",
+       "u": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm"
+      }
+     ]
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "TID 재협상·PSO 요금 세부 미정·지하수 규제, 2028년 전력 램프 일정 확인 필요",
+    "questions": [
+     "Pittsburg 카운티가 TID를 다시 표결했나(조건은)?",
+     "OCC가 대형부하 전력 조달 방식 등 남은 조건을 결정했나?",
+     "SB 259가 Kiowa 냉각 설계에 영향이 있나?",
+     "IREN 공시에서 Kiowa 일정(2028년 전력 램프, 1,600MW)이 유지되나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "TID 재표결?",
+      "a": "아직 — 재표결 보도 없음"
+     },
+     {
+      "q": "OCC가 PSO 요금 승인?",
+      "a": "부분 예 — 11/5 요금 등급 승인, 세부는 추가 검토(보도 1곳)"
+     },
+     {
+      "q": "SB 259 영향?",
+      "a": "일부 — 11/1 시행일이 지남. 지하수 사용 허가를 직접 받는 데이터센터에만 적용되고, Kiowa 언급은 없음"
+     },
+     {
+      "q": "10-Q에서 일정 유지?",
+      "a": "확인 불가 — 11/5 보도자료에 일정 언급이 없고 10-Q는 뒷부분을 읽지 못함. 8/27 연간 보고서의 1,600MW를 바꾸는 발표는 찾지 못함"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "IREN",
+    "AEP"
+   ],
+   "data_issues": [
+    "11/5 10-Q는 뒷부분(경영진 설명)을 읽지 못해 Kiowa 문구가 있는지 확인하지 못함."
+   ]
+  },
+  {
+   "id": "p42",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": "0",
+   "status_ko": "2026-12-25 기준: 연방법원이 10/30 xAI의 소송 기각 신청을 받아들이지 않아 NAACP의 청정대기법 소송이 계속됨. xAI는 중간 항소 허가를 요청한 것으로 보이며 NAACP가 12/16 반대 서면 제출. 터빈 가동 중지 가처분 결정은 확인하지 못함. GW 단위 가동의 공식 확인은 없음.",
+   "holds": [
+    "NAACP 청정대기법 소송·예비 금지명령 신청(N.D. Miss. 3:26-cv-00074) — 가처분 결정 미확인",
+    "xAI의 중간 항소·소송 정지 요청(12월)",
+    "미시시피 Southaven 터빈 허가에 대한 SELC 항소(결과 미확인)"
+   ],
+   "events": [
+    {
+     "date": "2026-10-19",
+     "kind": "소송",
+     "title_ko": "법원, 연방 법무부의 소송 참가는 허용·기각 요청은 불허(뒤늦게 확인)",
+     "detail_ko": [
+      "NAACP 대 xAI 사건에서 DOJ가 참가할 수는 있지만 소송을 끝내 달라는 요청은 받아들이지 않음(보도)."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Mississippi Today",
+       "u": "https://mississippitoday.org/2026/10/21/judge-trump-administration-xai-naacp-lawsuit-southaven/"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-10-30",
+     "kind": "소송",
+     "title_ko": "연방법원, xAI의 청정대기법 소송 기각 신청 기각",
+     "detail_ko": [
+      "Debra Brown 판사는 터빈이 '이동식 오염원'이라 허가가 필요 없다는 xAI 주장을 받아들이지 않음.",
+      "위법 여부에 대한 최종 판결은 아님."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "TechCrunch",
+       "u": "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/"
+      },
+      {
+       "t": "Earthjustice(원고 측)",
+       "u": "https://earthjustice.org/case/xai-illegal-gas-power-plant-data-center-colossus"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "소송",
+     "title_ko": "NAACP, xAI의 중간 항소·정지 요청에 반대 서면 제출",
+     "detail_ko": [
+      "원고 측 대리인 페이지 기준. 법원의 허가 여부는 확인하지 못함."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Earthjustice 사건 페이지(원고 측)",
+       "u": "https://earthjustice.org/case/xai-illegal-gas-power-plant-data-center-colossus"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "터빈 전력의 법적 지위 다툼이 계속, 가동 규모 공식 확인 없음",
+    "questions": [
+     "가처분(터빈 중지) 결정은?",
+     "xAI의 중간 항소 허가·정지 요청 결과는?",
+     "xAI(SpaceX)가 Colossus 2 가동 규모를 공식 확인했나(단계 1 → 0)?",
+     "Tulane Rd 확장 건물 진척은?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "가동 공식 확인?",
+      "a": "아직"
+     },
+     {
+      "q": "허가 항소·금지명령 결과?",
+      "a": "부분 — 기각 신청은 10/30 불허, 가처분·허가 항소 결과는 아직"
+     },
+     {
+      "q": "Tulane Rd 진척?",
+      "a": "아직"
+     },
+     {
+      "q": "단계 0 후보 확인?",
+      "a": "아직 — 후보 유지"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "터빈 수가 27·35·59·69기 등 출처마다 다름."
+   ]
+  },
+  {
+   "id": "p43",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: Prometheus Hyperscale이 10/28 Natrona 카운티 사업에서 빠졌고, 토지 소유주 Russell Gordy 측(Falls Ranch)이 새 개발 주체로 이어받음. 12/8 카운티 계획위원회가 1.25GW 계획단위개발(PUD)에 찬성했고 카운티 위원회가 2027-01-05 심의 예정. 임차인 없음.",
+   "holds": [
+    "카운티 위원회의 계획단위개발(PUD) 승인 전(1/5 심의 예정), 이후 조건부 사용허가 필요",
+    "지역 주민 반대"
+   ],
+   "events": [
+    {
+     "date": "2026-10-28",
+     "kind": "기타",
+     "title_ko": "Prometheus, Natrona·Converse 카운티 데이터센터 계획 철수(뒤늦게 확인)",
+     "detail_ko": [
+      "회사 사장이 언론에 두 카운티 계획을 더 추진하지 않는다고 밝힘. Natrona 카운티에 허가 신청은 낸 적이 없음.",
+      "Uinta 카운티 사업은 계속하며 다른 부지를 검토한다고 설명. 이후 Gordy 측이 같은 부지 사업을 이어받음."
+     ],
+     "grade": 2,
+     "src": [
+      {
+       "t": "Cowboy State Daily (2026-10-28)",
+       "u": "https://cowboystatedaily.com/2026/10/28/prometheus-abruptly-drops-natrona-data-center-project-eyes-new-wyoming-locations/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "인허가",
+     "title_ko": "Natrona 카운티 계획위원회, Falls Ranch 데이터센터 PUD 찬성",
+     "detail_ko": [
+      "1.25GW, 약 1,275에이커 계획. 첫 관문 통과이며 카운티 위원회 심의(1/5)가 남음.",
+      "승인돼도 조건부 사용허가를 따로 받아야 함. 임차인은 정해지지 않음."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Cowboy State Daily (2026-12-10)",
+       "u": "https://cowboystatedaily.com/2026/12/10/natrona-county-official-says-data-center-critics-actually-improved-the-plan/"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "개발사 교체, 1/5 카운티 위원회 심의",
+    "questions": [
+     "1/5 카운티 위원회가 PUD를 승인했나?",
+     "조건부 사용허가·주 산업입지 허가 신청이 접수됐나?",
+     "임차인 또는 새 개발 파트너가 정해졌나?"
+    ],
+    "next_check": "2027-01-05",
+    "answered": [
+     {
+      "q": "용도 심사 일정?",
+      "a": "예 — 12/8 계획위원회 찬성, 1/5 카운티 위원회"
+     },
+     {
+      "q": "주 산업입지 허가 신청?",
+      "a": "아직"
+     },
+     {
+      "q": "임차인 확약 또는 이동?",
+      "a": "임차인 없음. Prometheus는 사업에서 철수"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "비용 '5억 달러' 표기는 1.25GW 규모에 비해 낮아 확인이 필요함.",
+    "새 개발 법인의 정확한 이름은 확인하지 못함."
+   ]
+  },
+  {
+   "id": "p44",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "2",
+   "stage_now": "2",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 10/30 이후 신규 정보 찾지 못함(검색 1회). 용도 승인 이후 착공·임차인 소식 없음.",
+   "holds": [],
+   "events": [],
+   "followup": null,
+   "tickers_touched": [],
+   "data_issues": [
+    "Social Capital이 공동 투자자이고 토지를 데이터센터 개발사에 되팔 계획이라는 보도가 있으나 날짜를 확인하지 못함."
+   ]
+  },
+  {
+   "id": "p45",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 10/30 이후 신규 정보 찾지 못함(검색 3회). 8/19 판결(2025-05 조례 무효) 뒤 새 조례 채택은 확인하지 못함.",
+   "holds": [
+    "Clifton 타운십 새 데이터센터 조례 미채택(확인 기준)",
+    "개발사 유효성 이의·조례 수정안 계류",
+    "1월 합의에 대한 제3자 이의(1월 말 심리, 결과 미확인)"
+   ],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "조례 공백·합의 다툼·개발사 이의",
+    "questions": [
+     "Clifton 타운십이 새 조례를 채택했나?",
+     "1월 합의에 대한 이의의 결정은?",
+     "개발사 이의 심리 일정은?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "새 조례 채택?",
+      "a": "아직"
+     },
+     {
+      "q": "합의 유효·청원 결과?",
+      "a": "아직"
+     },
+     {
+      "q": "이의 심리 일정?",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  }
+ ]
+}

@@ -1,0 +1,626 @@
+{
+ "group": "g5",
+ "checked_at": "2026-12-25",
+ "window": [
+  "2026-10-30",
+  "2026-12-25"
+ ],
+ "projects": [
+  {
+   "id": "p61",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 공사 중(2단계 일부 가동) 그대로. 3단계 401 수질인증서는 6/5 발급 보도가 있고, 2.13에이커 고립습지 허가(SRIP01408)의 최종 결정은 이번에도 찾지 못했다.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "3단계 고립습지 허가 결정 미확인",
+    "questions": [
+     "IDEM이 3단계 고립습지 2.13에이커 허가(SRIP01408)를 발급했나?",
+     "2단계 5동 중 가동 중인 동은 몇 개인가?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "IDEM이 3단계 습지 매립 허가를 승인했나?",
+      "a": "아직(검색 3회에서 SRIP01408 결정 공고·보도 못 찾음)"
+     },
+     {
+      "q": "2단계 5동 중 가동 중인 동은 몇 개인가?",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "인디애나주가 구글 포트웨인 확장의 보호 습지 매립을 승인했다는 기사 제목이 있으나 날짜와 대상 허가를 확인하지 못함."
+   ]
+  },
+  {
+   "id": "p62",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-15 기준(Octus 보도) 공사 소송은 계속 중. 법원이 11월에 수정 소장의 일부를 기각했고, 남은 청구의 기각 신청을 심리 중이며, 남은 청구는 2028년 1월 본안 재판으로 갈 수 있다. 공사를 멈추라는 명령 보도는 없다.",
+   "holds": [
+    "Independence GUARD Alliance 소송: 일부 청구 기각(11월, 보도 1곳), 남은 청구 기각 신청 판단 대기 — 결과에 따라 원고가 공사 중지 가처분을 다시 신청할 수 있다는 보도",
+    "인디펜던스시 신규 데이터센터 6개월 모라토리엄(~2027-01-02)·10/5 규제 조례 — Nebius는 적용 대상 아님"
+   ],
+   "events": [
+    {
+     "date": "2026-12-15",
+     "kind": "소송",
+     "title_ko": "법원, 주민 소송 일부 기각 — 남은 청구는 판단 대기, 본안 재판은 2028년 1월 가능",
+     "detail_ko": [
+      "Octus 12/15 보도: 잭슨카운티 순회법원이 지난달(11월) 원고의 수정 소장 일부를 기각했다.",
+      "남은 청구에 대해 시와 ADC(Nebius 측 법인)의 기각 신청을 심리 중이며, 결과에 따라 주민이 가처분을 다시 신청할 수 있다.",
+      "살아남는 청구는 법원 일정상 2028년 1월 재판으로 갈 수 있다.",
+      "기사 일부만 열람. 날짜는 기사일이며 일부 기각 결정일은 확인 못함."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Octus (2026-12-15)",
+       "u": "https://octus.com/resources/articles/nebius-800-mw-data-center-in-missouri-awaits-key-court-rulings-that-could-spur-renewed-injunction-bid-by-residents-opposing-project/"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "남은 청구 기각 신청 판단과 가처분 재신청 가능성",
+    "questions": [
+     "법원이 남은 청구의 기각 신청을 어떻게 판단했나?",
+     "원고가 공사 중지 가처분을 다시 신청했나, 심리일이 잡혔나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "원고가 TRO 대신 무엇을 요청했나, 피고 측 기각 신청은?",
+      "a": "부분 — 수정 소장 일부가 11월 기각, 남은 청구의 기각 신청은 판단 대기(Octus 12/15)"
+     },
+     {
+      "q": "가처분 또는 본안 심리 날짜가 잡혔나?",
+      "a": "부분 — 본안 재판 2028년 1월 가능(법원 일정, 보도). 가처분 심리일은 없음"
+     },
+     {
+      "q": "Nebius가 3분기 실적에서 소송·1단계 일정을 언급하나?",
+      "a": "검색 요약 기준 소송 언급과 인디펜던스 1단계 가동일은 확인 못함. 주주서한은 미주리를 포함한 자체 부지를 언급(서한 원문 미열람)"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "NBIS"
+   ],
+   "data_issues": [
+    "Octus는 사업 규모를 800MW로 표기(이 목록의 1.2GW는 최대치)."
+   ]
+  },
+  {
+   "id": "p63",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 TCEQ가 현장 가스발전(1,605MW) 표준 대기허가를 11/16께 내줬고(보도), 주민 측이 이 허가를 뒤집어 달라는 법적 대응을 시작했다. 첫 50MW 가동 소식은 없다.",
+   "holds": [
+    "가스발전 대기허가에 대한 주민 측 이의(12월, 보도) — 결과 미정",
+    "텍사스 당선인의 새 허가 중단 공약(1/19 취임) — 이미 나온 허가에 미치는 영향은 미확인"
+   ],
+   "events": [
+    {
+     "date": "2026-11-16",
+     "kind": "인허가",
+     "title_ko": "TCEQ, CloudBurst 가스발전(1,605MW) 표준 대기허가 승인",
+     "detail_ko": [
+      "가스터빈 42기와 연료전지 구성이며 허가 명의는 Evolve Energy(CloudBurst와 대표가 같음)다.",
+      "표준허가 등록 방식이라 공고·의견수렴 없이 승인됐다.",
+      "날짜는 11/18 기사의 '월요일'로 계산했다. TCEQ 원문은 확인하지 못했다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Public Citizen (2026-11-18)",
+       "u": "https://www.citizen.org/news/lame-duck-data-center-rush-texas-regulator-restarts-data-center-permitting-without-telling-the-public/"
+      },
+      {
+       "t": "News4 San Antonio (2026-12-09, 12/10 수정)",
+       "u": "https://news4sanantonio.com/news/local/neighbors-lawsuit-attempts-to-overturn-data-centers-environmental-permits"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "소송",
+     "title_ko": "주민들, CloudBurst 환경허가를 뒤집어 달라는 법적 대응",
+     "detail_ko": [
+      "News4 San Antonio가 12/9 보도했다. 접수일과 대상 허가(가스발전·비상발전기 중)는 기사에 없다.",
+      "업계 매체 검색 요약은 12/7 TCEQ에 재검토 신청을 냈고 TCEQ의 처리 기한이 2027-02-11로 늘었다고 전한다(원문 403, 미열람)."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "News4 San Antonio (2026-12-09, 12/10 수정)",
+       "u": "https://news4sanantonio.com/news/local/neighbors-lawsuit-attempts-to-overturn-data-centers-environmental-permits"
+      },
+      {
+       "t": "Construction Review (원문 403, 검색 요약)",
+       "u": "https://constructionreviewonline.com/proposed-gas-plant-at-14bn-cloudburst-data-center-in-texas-puts-state-owned-tceq-under-pressure/"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "허가 이의 결과와 첫 가동 확인",
+    "questions": [
+     "TCEQ 재검토 신청·법적 대응의 결과는(처리 기한 2027-02-11 보도)?",
+     "첫 50MW가 실제 가동됐나?",
+     "Energy Transfer 가스 공급 계약의 FID 조건이 충족됐나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "TCEQ에 가스발전 대기허가를 신청했나, 9/21 중단 대상인가?",
+      "a": "해결 — 재개 뒤 11/16께 승인(보도)"
+     },
+     {
+      "q": "첫 50MW 가동이 2026년 4분기에 맞춰지나?",
+      "a": "아직(확인 자료 없음)"
+     },
+     {
+      "q": "FID 조건이 충족됐나?",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "ET"
+   ],
+   "data_issues": [
+    "보도의 '1,605MW'는 가스+연료전지 발전 용량으로, 이 목록의 1.2GW(전력 용량)와 다른 수치임.",
+    "가스발전과 디젤발전기 허가가 따로 나갔다는 보도가 있음."
+   ]
+  },
+  {
+   "id": "p64",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": "X",
+   "status_ko": "2026-12-25 기준 지난 점검 이후 신규 정보 찾지 못함(검색 2회). 후임 개발사 공개, Vistra 소송 판결, 공사 재개 소식 모두 없다.",
+   "holds": [
+    "Vistra와 설퍼스프링스 시의 소송 계속(전력설비 공사 임시금지명령 보도)",
+    "개발사 MSB Global 교체 방침, 후임 미공개",
+    "ERCOT 감사(12/10) 탈락 명단은 비공개라 해당 여부 미확인"
+   ],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "소송·개발사 문제의 결론이 남음",
+    "questions": [
+     "후임 개발사가 공개됐나?",
+     "Vistra 소송의 판결·재판 날짜가 나왔나?",
+     "현장 공사가 멈춰 있나(회사·시 문서 또는 언론 2곳)?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "후임 개발사가 공개됐나?",
+      "a": "아직"
+     },
+     {
+      "q": "Rule 91a 판결·새 재판 날짜는?",
+      "a": "아직"
+     },
+     {
+      "q": "현장 공사가 멈춰 있나?",
+      "a": "아직(새 자료 없음)"
+     },
+     {
+      "q": "ERCOT 감사 대상인가?",
+      "a": "아직 — 탈락 프로젝트 이름 비공개"
+     },
+     {
+      "q": "단계 X 확인이 되나?",
+      "a": "아직 — 후보 유지"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p65",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 뚜렷한 새 사건 없음(검색 1회). 추적 사이트와 지역 방송은 공사 중이라고 전한다(기사 날짜 미확인).",
+   "holds": [
+    "인디애나 카운티·시 모라토리엄 확산 — 이미 승인된 사업이라 영향 낮음(해석)"
+   ],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "AES Indiana가 현장에 1,200MW 변전소를 계획하고 물을 하루 약 400만 갤런 쓴다는 보도(Inside Indiana Business)가 있으나 날짜를 확인하지 못함."
+   ]
+  },
+  {
+   "id": "p66",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "2",
+   "stage_now": "2",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 지난 점검 이후 신규 정보 찾지 못함(검색 1회). 2단계 공병단 허가 결정과 1단계 착공 자료가 없다.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "2단계 습지 허가·1단계 착공 확인",
+    "questions": [
+     "공병단 2단계 허가 결정이 났나?",
+     "1단계 공사가 시작됐나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "공병단이 공고·결정을 냈나?",
+      "a": "아직"
+     },
+     {
+      "q": "1단계 공사가 시작됐나?",
+      "a": "아직"
+     }
+    ],
+    "close": true,
+    "close_why": "4주 넘게 새 소식 없음 — 잠잠"
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "2단계 신청 시점 표기가 2026-07·2026-08-04·2026-10-21로 자료마다 다름."
+   ]
+  },
+  {
+   "id": "p67",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 신규 정보 찾지 못함(검색 1회). 최근 확인 사실은 2026-05 첫 건물 골조 완공.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p68",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 RIC4 자체의 신규 진척 정보 찾지 못함(검색 1회).",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "QTS가 헨리코 Varina에 약 1,100에이커·17개 동 확장을 준비한다는 보도(WTVR 5/18)는 이 사업과 별개이며 승인 여부 미확인."
+   ]
+  },
+  {
+   "id": "p69",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 지난 점검 이후 신규 정보 찾지 못함(검색 1회).",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p70",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 공사 중(회사 발표). 현장 가스발전 대기허가(TCEQ 182880)의 발급 여부는 확인하지 못했다. 업계 매체는 감세 신청서상 총 1,030MW(1단계 530MW, 2단계 500MW)라고 전한다(기사 날짜 미확인).",
+   "holds": [
+    "가스발전 대기허가 발급 여부 미확인 — 텍사스 당선인의 새 허가 중단 공약(1/19 취임) 영향 가능(해석)",
+    "ERCOT 감사 탈락 명단 비공개 — 해당 여부 미확인"
+   ],
+   "events": [
+    {
+     "date": "2026-02-05",
+     "kind": "전력",
+     "title_ko": "(뒤늦게 확인) Crusoe, Goodnight 데이터센터 현장 발전 대기허가(182880) 신청 — 심사 중 문서",
+     "detail_ko": [
+      "TCEQ 요약문: 위치는 암스트롱카운티 Claude, 연간 예상 배출은 질소산화물 552.1톤·온실가스 약 459만 톤이다.",
+      "날짜는 PDF 생성일이며 접수일이 아니다. 이후 발급 여부는 확인하지 못했다."
+     ],
+     "grade": 1,
+     "src": [
+      {
+       "t": "TCEQ 대기허가 182880 쉬운 말 요약문(스페인어)",
+       "u": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/182880-pls-spanish.pdf"
+      }
+     ]
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "가스발전 허가 발급과 용량 확인",
+    "questions": [
+     "TCEQ 182880 허가가 발급됐나?",
+     "첫 동 가동 시점이 공개됐나?",
+     "총 용량 1,030MW를 회사·카운티 문서로 확인할 수 있나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "캠퍼스 총 MW와 첫 동 가동 시점은?",
+      "a": "부분 — 감세 신청서상 1,030MW(업계 매체, 날짜 미확인). 첫 동 가동 시점 없음"
+     },
+     {
+      "q": "ERCOT·SPP, 감사 대상?",
+      "a": "아직"
+     },
+     {
+      "q": "933MW 허가가 9/21 이전 발급됐나?",
+      "a": "부분 — 허가번호 182880 신청 확인, 발급 기록 못 찾음"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "Crusoe가 사업을 구글에 넘기기로 했다는 자료(날짜 미상)와 'Crusoe가 구글 캠퍼스를 개발한다'는 9/28 회사 발표가 함께 있어 소유 구조 확인이 필요함."
+   ]
+  },
+  {
+   "id": "p71",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-11-06 10-Q 기준 Morgantown 발전소 인수는 아직 종결 전이다. FERC는 7/29 승인했고 다른 조건·동의가 남았으며, 이번 10-Q에서는 예상 종결 시점 문구를 찾지 못했다. 찰스카운티 인허가·메릴랜드 PSC 결정 소식은 없다.",
+   "holds": [],
+   "events": [
+    {
+     "date": "2026-11-06",
+     "kind": "인허가",
+     "title_ko": "TeraWulf 3분기 10-Q: Morgantown 인수 미종결, 남은 조건·동의 있음",
+     "detail_ko": [
+      "9/30 분기 10-Q(11/6 제출)는 FERC 7/29 승인 뒤에도 다른 종결 조건과 필요한 동의가 남았다고 적었다.",
+      "예상 종결 시점 문구는 확인되지 않았다(직전 10-Q는 2026년 하반기 예상)."
+     ],
+     "grade": 1,
+     "src": [
+      {
+       "t": "TeraWulf 10-Q(2026-09-30 분기, 11/6 제출)",
+       "u": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm"
+      }
+     ]
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "인수 종결 지연 여부",
+    "questions": [
+     "Morgantown 인수가 종결됐나(2026년 하반기 예상이 지켜졌나)?",
+     "찰스카운티 용도·부지 인허가나 메릴랜드 PSC 절차가 시작됐나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "Morgantown 인수가 종결됐나, 남은 승인은?",
+      "a": "아직 — 남은 조건·동의의 구체 목록은 없음"
+     },
+     {
+      "q": "찰스카운티 인허가가 시작됐나?",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "WULF"
+   ],
+   "data_issues": []
+  },
+  {
+   "id": "p72",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "X",
+   "stage_now": "X",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 진행 불확실. 이스트피시킬 타운의 3년 모라토리엄(20MW 초과)이 적용되고, 사업자는 이를 뒤집으려 소송을 낸 것으로 전해진다(추적 사이트 1곳). 사업 철회의 공식 확인은 없다.",
+   "holds": [
+    "이스트피시킬 타운 데이터센터(20MW 초과) 모라토리엄, 2029-07까지",
+    "뉴욕 주지사 행정명령: 50MW 이상 주 환경허가 최대 1년 보류",
+    "타운 감독관: 정식 신청서·부지계획이 접수된 적 없고 현행 용도지역은 단독 데이터센터를 허용하지 않음(2026-06 보도)"
+   ],
+   "events": [
+    {
+     "date": "2026-11",
+     "kind": "소송",
+     "title_ko": "Treetop이 타운 모라토리엄을 취소해 달라고 낸 소송, 11월 연방법원으로 이송(추적 사이트 1곳)",
+     "detail_ko": [
+      "Baxtel만 확인된다. 접수일·청구 내용은 미확인이다."
+     ],
+     "grade": 4,
+     "src": [
+      {
+       "t": "Baxtel",
+       "u": "https://baxtel.com/data-center/treetop-east-fishkill"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "소송 결과와 철회 여부",
+    "questions": [
+     "Treetop 소송의 법원·청구·진행 상황을 법원 기록이나 언론에서 확인할 수 있나?",
+     "사업자나 타운이 철회를 공식 확인했나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "Donovan Drive Holdings와 Treetop 사업이 같은 부지·사업인가?",
+      "a": "같은 곳으로 보임(Donovan Drive 부지, 해석)"
+     },
+     {
+      "q": "철회·모라토리엄 적용을 공식 확인했나?",
+      "a": "부분 — 모라토리엄 의결 확인(보도), 철회 확인 없음. NYISO 대기열에서 빠졌다는 보도"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "소규모 부속시설과 경제개발 특별허가 대상은 모라토리엄 예외라는 보도가 있음(검색 요약)."
+   ]
+  },
+  {
+   "id": "p73",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 지난 점검 이후 신규 정보 찾지 못함(검색 1회). 부지 매각 미종결·용도변경 전으로 알려진 상태.",
+   "holds": [
+    "나바호 LeChee 지부·나바호 네이션 반대 결의 — 법적 효력 미확인"
+   ],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p74",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 지난 점검 이후 신규 정보 찾지 못함(검색 1회). 회사는 첫 전력 공급 목표를 2028년 6월로 밝힌 바 있다(2026-01 발표).",
+   "holds": [
+    "일리노이 신규 DC 판매세 면제 중단 — 영향 여부 미확인"
+   ],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "Tract 1월 발표: 첫 통전 2028-06, 전체 부하 2032. 반대 청원(change.org) 있음."
+   ]
+  },
+  {
+   "id": "p75",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 지난 점검 이후 신규 정보 찾지 못함(검색 1회).",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  }
+ ]
+}

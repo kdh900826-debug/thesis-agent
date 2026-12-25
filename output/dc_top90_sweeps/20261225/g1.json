@@ -1,0 +1,858 @@
+{
+ "group": "g1",
+ "checked_at": "2026-12-25",
+ "window": [
+  "2026-10-30",
+  "2026-12-25"
+ ],
+ "projects": [
+  {
+   "id": "p01",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 11~12월 새 발표는 찾지 못했다. 뒤늦게 확인한 것은 회사의 7/23 발표(가스관 확정 수송 용량 확보)이며, 공사 중(9월 보도) 상태를 유지한다.",
+   "holds": [],
+   "events": [
+    {
+     "date": "2026-07-23",
+     "kind": "전력",
+     "title_ko": "Creekstone, Delta Gigasite용 가스관 확정 수송 용량 확보 발표(뒤늦게 확인)",
+     "detail_ko": [
+      "회사 보도자료(Business Wire 7/23)는 캠퍼스에 쓸 연료 공급 계약용 가스관 확정 용량을 확보했다고 밝혔다.",
+      "원문 미열람(접속 차단) — 검색 요약 기준이며 용량 수치는 확인하지 못했다."
+     ],
+     "grade": 1,
+     "src": [
+      {
+       "t": "Business Wire (Creekstone, 2026-07-23)",
+       "u": "https://www.businesswire.com/news/home/20260723531990/en/"
+      }
+     ],
+     "rumor": false
+    }
+   ],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "유타주 경제기회국의 세금 감면 지원(투자 약정 170억 달러) 페이지가 검색되나 게시 날짜를 확인하지 못해 사건으로 올리지 않음(https://business.utah.gov/?p=87333)."
+   ]
+  },
+  {
+   "id": "p02",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 엔비디아가 늦게 낸 10-Q(12/9)에 이 캠퍼스 관련 보증이 최대 1,050억 달러로 적혔다(보도). OpenAI 계열사가 빌리는 약 4.25GW 임차를 뒷받침하는 보증이고, 지금까지 실제로 지급한 돈은 없다. 첫 가스발전소(최대 1.77GW)는 오하이오 전력부지위원회(OPSB) 심사 중이다 — 12/10 공청회를 열었고 1월에 증거 심리가 예정돼 있다(보도).",
+   "holds": [
+    "가스발전소 OPSB 인허가 결정 전(2027년 1월 증거 심리 예정, 보도)",
+    "Ohio EPA 허가·육군공병단 개별허가 결과 미확인"
+   ],
+   "events": [
+    {
+     "date": "2026-12-09",
+     "kind": "자금",
+     "title_ko": "엔비디아 10-Q: PORTS 캠퍼스 임차(약 4.25GW) 보증 최대 1,050억 달러 기재(보도)",
+     "detail_ko": [
+      "10/25 기준 SB Energy 관련 보증의 최대 노출액이 1,050억 달러다. 네오클라우드 임차 보증 35억 달러, 전력·시스템 관련 95억 달러를 더하면 보증 합계가 1,180억 달러다.",
+      "오하이오 파이크 카운티에서 OpenAI 계열사가 빌리는 약 4.25GW 임차를 뒷받침한다. 지금까지 지급한 돈은 없다고 보도됐다.",
+      "10-Q 원문은 직접 열지 않았다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "24/7 Wall St. (2026-12-10)",
+       "u": "https://247wallst.com/investing/2026/12/10/nvidias-10-q-shows-up-to-9-5-billion-of-guarantees-for-its-ai-cloud-partners/"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "인허가",
+     "title_ko": "PORTS 첫 가스발전소(최대 1.77GW) OPSB 공청회 — 1월 증거 심리 예정",
+     "detail_ko": [
+      "보도에 따르면 착공은 2027년 초 예정, 첫 서버 가동은 2028년, 전체 완공은 2032년이 목표다(계획).",
+      "OPSB 결정은 아직이다. 심리 날짜는 보도에 없다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "FOX19 (2026-12-11)",
+       "u": "https://www.fox19.com/2026/12/11/natural-gas-plants-massive-ohio-data-center-project-draw-support-criticism/"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "보증 조건은 확인, 가스발전 인허가 결정 대기",
+    "questions": [
+     "OPSB(사건 26-0746-EL-BGN으로 소개됨) 1월 증거 심리와 결정은?",
+     "2027년 초 가스발전소 착공이 시작되나?",
+     "데이터센터 건물 현장 공사 진척이 확인되나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "NVIDIA 10-Q/8-K에 보증 1,050억 달러가 어떤 조건(단계별 발동·한도)으로 적혀 있나?",
+      "a": "일부 — 최대 1,050억 달러·약 4.25GW, 지금까지 지급 없음(보도 경유, 10-Q 원문은 열지 않음)"
+     },
+     {
+      "q": "가스발전 9.2GW 인허가(오하이오 EPA·OPSB) 진행 상황은?",
+      "a": "첫 1.77GW 발전소가 OPSB 심사 중(12/10 공청회). 나머지와 Ohio EPA 결과는 아직"
+     },
+     {
+      "q": "2028년 첫 800MW 일정에 맞춘 현장 공사 진척은?",
+      "a": "아직 — 보도 없음"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "이번 검색의 1.77GW 첫 발전소 사건번호(26-0746-EL-BGN)는 단체 발표자료 요약에만 있어 미확인.",
+    "임차 기간이 보도마다 20년(NVIDIA 발표)과 10년(Axios)으로 다름."
+   ]
+  },
+  {
+   "id": "p03",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 지난 점검 이후 신규 정보 찾지 못함. 임차인·자금 조달 발표는 여전히 없고, 2027년 상반기 첫 전력은 회사 주장이다. TCEQ 인허가 심사는 11월에 재개됐다.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "부지정지 이후 실제 발전설비 공사가 시작됐나?",
+      "a": "아직 — 확인 자료 없음"
+     },
+     {
+      "q": "임차인(하이퍼스케일러)이나 프로젝트 파이낸싱이 발표됐나?",
+      "a": "아직"
+     },
+     {
+      "q": "9/21 동결로 보류된 추가 TCEQ 승인(물·변경허가)이 있나?",
+      "a": "동결은 11월 해제(TCEQ 심사 재개). 이 사업의 보류 건은 확인된 것 없음"
+     }
+    ],
+    "close": true,
+    "close_why": "4주 넘게 새 소식 없음 — 잠잠"
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "Global Energy Monitor는 발전소를 '착공 전'으로 표시해 이 목록의 '공사 중'과 다름. 그 자료의 갱신 시점을 알 수 없어 단계는 그대로 둠."
+   ]
+  },
+  {
+   "id": "p04",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 612.9MW 가스발전의 주요 대기 허가는 최종 발급 전이며, 업계 매체 1곳은 TCEQ 결정 예상 시점을 2027년 1월 중순으로, 1단계 건물 수직 공사가 진행 중이라고 전했다(단독·미확인). 회사의 임차인 발표는 없다.",
+   "holds": [
+    "주요 대기 허가 미발급(결정 예상 2027년 1월 중순, 매체 1곳)"
+   ],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "대기 허가 결정 예정",
+    "questions": [
+     "TCEQ가 Nexus Hubbard Power 대기 허가를 1월 중순에 결정했나, 공청회(쟁송) 요청은 어떻게 처리됐나?",
+     "1단계 건물 공사 진행이 다른 자료로 확인되나?"
+    ],
+    "next_check": "2027-01-20",
+    "answered": [
+     {
+      "q": "TCEQ가 Nexus Hubbard Power 대기 허가에 공청회를 허용했나, 최종 발급은 언제인가?",
+      "a": "아직 — 동결은 11월 해제. 공청회 허용 여부 자료 없음, 결정 예상 2027년 1월 중순(매체 1곳)"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "'1월 중순 결정' 기사(Construction Review Online)는 게시일 미확인·원문 접속 차단이라 사건으로 올리지 않음: https://constructionreviewonline.com/nexus-pushes-forward-on-400m-texas-data-center-build-ahead-of-critical-january-air-permit-decision/",
+    "Anthropic 임차는 추적 사이트의 '보도된 임차인' 표시와 TDLR의 '미정'이 엇갈림."
+   ]
+  },
+  {
+   "id": "p05",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 지난 점검 이후 신규 정보 찾지 못함. 2025-11 토지 옵션 발표 단계이며 인허가·자금·착공 보도가 없다.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p06",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "X",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: Nscale이 12/9부터 Monarch 캠퍼스 공사를 단계적으로 멈췄다(회사 확인). 전체 자금이 확보되지 않았고 2027년 1분기 자금 마감 뒤 재개하겠다는 것이 회사 목표다. 안전·규정 필수 인력만 남는다.",
+   "holds": [
+    "자금 조달 미완료로 공사 단계적 중단(2027년 1분기 마감 목표, 회사 주장)",
+    "7월 주 환경당국의 침식·토사 관리 위반 시정명령(매체 1곳, 해소 여부 미확인)"
+   ],
+   "events": [
+    {
+     "date": "2026-11-12",
+     "kind": "고객",
+     "title_ko": "Nscale 정정 S-1: Anthropic 계약 460MW·최대 약 446억 달러, 자금은 미확정(보도)",
+     "detail_ko": [
+      "계약 서명일은 8/25이며 납기를 일정 기간 넘기면 Anthropic이 해당 분을 책임 없이 해지할 수 있다.",
+      "첫 건물의 데이터센터·전력 투자액은 100억~105억 달러, 캠퍼스 GPU 등 장비는 210억~220억 달러로 추정됐다.",
+      "SEC 원문은 직접 열지 않았다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "The Stack",
+       "u": "https://www.thestack.technology/nscales-s-1-shows-it-still-needs-financing-for-44-6b-anthropic-deal/"
+      },
+      {
+       "t": "VKTR",
+       "u": "https://www.vktr.com/ai-market/nscale-says-it-needs-more-financing-to-deliver-on-446b-anthropic-deal/"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "중단",
+     "title_ko": "Nscale, Monarch 공사 단계적 중단 — 자금 마감 뒤 재개 목표",
+     "detail_ko": [
+      "회사는 '관리된 감축'이며 즉시 전면 중단은 아니라고 설명했다. 연휴 휴무는 원래 계획돼 있었다.",
+      "전체 자금이 아직 확보되지 않았고 2027년 1분기 마감을 기대한다(회사 설명).",
+      "부지 매각설은 회사가 부인했다(검색 요약)."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Construction Dive",
+       "u": "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/"
+      },
+      {
+       "t": "TechCrunch (2026-12-10)",
+       "u": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "공사 중단·자금 마감 대기",
+    "questions": [
+     "2027년 1분기 자금 조달이 마감되고 공사가 재개되나?",
+     "Anthropic이 납기 지연을 이유로 계약 분을 해지하거나 조건을 바꾸나?",
+     "두 번째 건물 계약이 확정되나?",
+     "주 환경당국 시정명령은 해소됐나, 대기 허가 승인은 WVDEP 자료로 확인되나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "Nscale 또는 Anthropic이 Monarch 계약(460MW)을 공식 발표·공시했나?",
+      "a": "예 — Nscale S-1에 460MW·최대 446억 달러(보도 2곳 경유). Anthropic 입장 표명은 없음"
+     },
+     {
+      "q": "Microsoft 1.35GW 의향서 철회가 Nscale 공시(IPO 관련 서류 포함)나 Microsoft 발언으로 확인되나?",
+      "a": "아직 — FT·Bloomberg 보도뿐"
+     },
+     {
+      "q": "두 번째 건물 계약이 확정되나, 규모(460MW vs 720MW)는?",
+      "a": "아직"
+     },
+     {
+      "q": "WVDEP 건설허가·대기허가 진행은?",
+      "a": "일부 — 대기 허가가 중단 발표 직전 승인됐다는 보도 1곳(mgrid 12/20), 당국 문서 미확인"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "단계 '불확실'은 공사 일시 중단(회사 확인, 언론 2곳)과 자금 미확보를 기준으로 적었다. 공사 재개가 확인되면 '공사 중'으로 되돌린다.",
+    "총액 표기가 310억·450억·690억 달러로 매체마다 다름(계약액과 투자액이 섞여 있음).",
+    "대기 허가 승인과 7월 시정명령은 매체 1곳(mgrid 12/20)에만 있음."
+   ]
+  },
+  {
+   "id": "p07",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "2",
+   "stage_now": "2",
+   "stage_candidate": "X",
+   "status_ko": "2026-12-25 기준: 카운티 승인은 유지되지만 묶인 일이 많다. 새 물 사용권 신청(10/15)에 이의 900건 넘게 접수됐고(12/1 마감) 주 기술관의 결정은 최대 18개월이 걸릴 수 있다. 주민투표 소송은 12/22 심리 뒤 판사가 60일 안(2027-02-20 무렵)에 판단하겠다고 했다.",
+   "holds": [
+    "주민투표 거부 불복 소송 — 12/22 심리, 결정 대기(2027-02-20 무렵)",
+    "물 사용권 신청 a55167 심사 중(이의 900건 초과)",
+    "MIDA·카운티 위헌 소송(제3지방법원) 새 소식 미확인"
+   ],
+   "events": [
+    {
+     "date": "2026-10-15",
+     "kind": "인허가",
+     "title_ko": "Stratos 개발사, 새 물 사용권 변경 신청(a55167, 1,712에이커피트) 접수",
+     "detail_ko": [
+      "앞선 신청 2건은 철회됐다.",
+      "신청 번호·날짜는 검색 요약 기준이다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Earthjustice 이의서",
+       "u": "https://earthjustice.org/document/stratos-data-center-protest"
+      },
+      {
+       "t": "KSL",
+       "u": "https://www.ksl.com/article/environmental-groups-file-challenge-to-stratos-data-center-water-use-application/51649207"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-12-01",
+     "kind": "인허가",
+     "title_ko": "물 사용권 신청 이의 접수 마감 — 900건 넘게 접수",
+     "detail_ko": [
+      "주 기술관이 이의와 신청을 검토하며 심리를 열 가능성이 크다.",
+      "결정은 최대 18개월이 걸릴 수 있고 법원에 다툴 수 있다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Salt Lake Tribune (2026-12-03)",
+       "u": "https://www.sltrib.com/news/2026/12/03/protest-period-over-stratos/"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "소송",
+     "title_ko": "주민투표 소송 기각 신청 심리 — 판사, 60일 안 결정 예고",
+     "detail_ko": [
+      "1지방법원 Spencer Walsh 판사가 약 90분 심리 후 판단을 보류했다.",
+      "쟁점은 5월 카운티 결의가 행정 행위인지 입법 행위인지다. 원고 측은 결과와 관계없이 주 대법원까지 갈 것으로 봤다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "KSL",
+       "u": "https://www.ksl.com/article/51653823/controversial-box-elder-county-data-center-project-lawsuit-focus-of-court-hearing"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "소송 결정·물 사용권 심사 대기",
+    "questions": [
+     "1지방법원이 주민투표 소송에 어떤 결정을 내리나(2027-02-20 무렵)?",
+     "주 기술관이 물 사용권 심리 일정을 잡나?",
+     "제3지방법원 위헌 소송에 MIDA가 답변·기각 신청했나?"
+    ],
+    "next_check": "2027-02-22",
+    "answered": [
+     {
+      "q": "수정 물 사용권 신청이 수자원국에 접수됐나(이의 접수 여부 포함)?",
+      "a": "예 — 10/15 접수, 이의 900건 초과(12/1 마감)"
+     },
+     {
+      "q": "제1지방법원 기각 신청 심리일·판결은?",
+      "a": "심리 12/22, 결정은 60일 안 예정"
+     },
+     {
+      "q": "제3지방법원 위헌 소송에 MIDA가 답변·기각 신청했나?",
+      "a": "아직"
+     },
+     {
+      "q": "MIDA 사무총장 교체(Hemmert) 뒤 Stratos 협약이 재검토되나?",
+      "a": "아직 — 새 자료 없음"
+     },
+     {
+      "q": "단계 2 → X 후보 — 회사·정부 문서 또는 다른 언론 2곳으로 확인되나?",
+      "a": "아직 — 소송·물 심사 계류는 확인되나 승인 효력은 유지"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p08",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: TensorWave 임대는 11/10 종료됐고, 같은 때 Fermi는 이름 없는 투자등급 하이퍼스케일러가 2027년부터 첫 600MW를 지원하기로 하고 선급금 2억 달러 약정을 맺었다고 발표했다. 장기 본임대차 계약은 아직 서명되지 않았다(11/12 공시).",
+   "holds": [
+    "장기 본임대차 미체결",
+    "자금: 9/30 기준 현금(제한 현금 포함) 3억 1,550만 달러, 순부채 9억 5,840만 달러(회사 공시)"
+   ],
+   "events": [
+    {
+     "date": "2026-11-12",
+     "kind": "고객",
+     "title_ko": "Fermi 3분기 발표: TensorWave 임대 종료, 하이퍼스케일러와 600MW 선급 약정(본계약 전)",
+     "detail_ko": [
+      "TensorWave 임대·서비스 계약과 AMD 신용보강 약정이 함께 종료됐다.",
+      "선급금 2억 달러 약정과 1,500만 달러 초기 공사·부지 개발 약정이 있고, 9,000만 달러 철골·자재 구매 약정은 협의 중이다.",
+      "본임대차는 협의 중이며 마감 시한은 발표문에 없다. 분기 순손실은 1억 4,160만 달러다."
+     ],
+     "grade": 1,
+     "src": [
+      {
+       "t": "Fermi 8-K 첨부 99.1 (2026-11-12)",
+       "u": "https://www.sec.gov/Archives/edgar/data/0002071778/000121390026118351/ea031197701ex99-1.htm"
+      }
+     ],
+     "rumor": false
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "고객 교체 — 본계약 대기",
+    "questions": [
+     "하이퍼스케일러와 장기 본임대차가 서명됐나(상대 공개 포함)?",
+     "9,000만 달러 철골·자재 약정이 체결됐나?",
+     "200MW 첫 전력 일정이 유지되나(11/12 발표문에는 날짜 없음)?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "TensorWave 계약의 보증 주체(AMD 여부)와 프로젝트 파이낸싱이 확정됐나?",
+      "a": "계약 자체가 11/10 종료, AMD 약정도 종료. 프로젝트 파이낸싱 발표 없음"
+     },
+     {
+      "q": "200MW 첫 상업 전력이 2027년 2월 전후로 나오나?",
+      "a": "아직 — 발표문은 600MW가 2027년에 시작한다고만 적음"
+     },
+     {
+      "q": "전 CEO Neugebauer 소송 진행 상황은?",
+      "a": "아직 — 찾지 못함"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "새 거래를 '구속력 없는 의향서'로 적은 보도와 달리, 회사 발표문은 선급금·초기 공사 약정은 '계약'이고 장기 본임대차만 미체결이라고 적음.",
+    "고객이 아마존이라는 보도 1곳이 있으나 회사가 확인하지 않음.",
+    "11/12 발표문에는 '추가 자금 없이는 12개월 운영이 어렵다'는 문구가 보이지 않음 — 10-Q 원문으로 다시 확인할 것."
+   ]
+  },
+  {
+   "id": "p09",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 추가 5GW 대기 허가가 발급됐다는 자료는 찾지 못했다. TCEQ 심사 동결은 11월에 해제됐다. 11/12 회사 발표문은 현재 허가분을 넘는 용량은 추가 허가가 있어야 한다고 적었다.",
+   "holds": [
+    "추가 5GW 대기 허가 미발급(확인된 발급 없음)",
+    "Fermi 자금·본계약 불확실(p08과 공통)"
+   ],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "추가 허가 대기",
+    "questions": [
+     "TCEQ가 3/27 접수한 5GW 허가 신청의 예비결정 공고를 냈나?",
+     "동부 부지 토지 확보 계약이 마무리됐나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "리포트의 'Matador East'가 3/27 접수한 5GW 추가 허가 신청과 같은 것인가?",
+      "a": "아직 — 확인 자료 없음"
+     },
+     {
+      "q": "TCEQ가 10/19 주지사실에 낸 이행 보고에 진행 중 신청 처리(기술검토 계속 여부)가 어떻게 적혔나?",
+      "a": "동결이 11월 해제돼 질문 효력 없음"
+     },
+     {
+      "q": "동부 부지 토지 확보 계약이 마무리됐나(회사는 미확정 인수 가능성 언급)?",
+      "a": "아직"
+     },
+     {
+      "q": "단계 3 → X 후보 — 회사·정부 문서 또는 다른 언론 2곳으로 확인되나?",
+      "a": "아직 — 새 근거 없음"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p10",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 지난 점검 이후 신규 정보 찾지 못함. 추적 사이트상 '제안/계획' 상태이며 허가 신청·자금·착공 보도가 없다.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "Webb County 현장 가스발전 TCEQ 허가 신청이 있나?",
+      "a": "아직 — 못 찾음"
+     },
+     {
+      "q": "1단계 300MW(2026년 목표) 자금 조달이 발표됐나?",
+      "a": "아직 — 2026년 목표를 채웠다는 자료 없음"
+     },
+     {
+      "q": "단계 3 → X 후보 — 회사·정부 문서 또는 다른 언론 2곳으로 확인되나?",
+      "a": "아직"
+     }
+    ],
+    "close": true,
+    "close_why": "4주 넘게 새 소식 없음 — 잠잠"
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p11",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: Indiana County 계획위원회가 12/9 AWS PIT100 예비 개발계획을 조건부 승인했다. 단계별 최종 계획 승인과 제3자 인허가는 남아 있다. 확정 계약 발표는 확인하지 못했다.",
+   "holds": [
+    "조건부 승인 조건 이행(개선보증 협약·용역 협약·확약서) 전"
+   ],
+   "events": [
+    {
+     "date": "2026-12-09",
+     "kind": "인허가",
+     "title_ko": "Indiana County 계획위원회, AWS PIT100 예비 개발계획 조건부 승인",
+     "detail_ko": [
+      "첫 최종 개발계획 등록 전에 개선보증 협약을 체결해야 한다.",
+      "AWS는 결의 채택 30일 안에 보건·안전 추가 확약서를 내고, 에스크로에 35만 달러를 예치하는 조건이 있다.",
+      "표결 수는 카운티 안내에 없다."
+     ],
+     "grade": 1,
+     "src": [
+      {
+       "t": "Indiana County Planning (icopd.org)",
+       "u": "https://icopd.org/"
+      }
+     ],
+     "rumor": false
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "조건 이행·최종 계획 대기",
+    "questions": [
+     "AWS가 확약서·협약을 냈고 단계별 최종 개발계획을 접수했나?",
+     "AWS와 Homer City Redevelopment 간 확정 계약이 발표됐나?",
+     "가스발전소 첫 전력 일정(2027년 말~2028년 초)이 유지되나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "Indiana County 계획위원회가 PIT100 예비계획을 언제 표결하나?",
+      "a": "12/9 조건부 승인"
+     },
+     {
+      "q": "AWS와 Homer City Redevelopment 간 확정 계약이 발표됐나?",
+      "a": "아직"
+     },
+     {
+      "q": "가스발전소 첫 전력 일정(2027년 말~2028년 초)이 유지되나?",
+      "a": "아직 — 새 정보 없음"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "9/9 보류는 추적 사이트 기준이고, 카운티 페이지 요약은 10/14 접수·11/18 보류로 적음 — 날짜가 서로 다름."
+   ]
+  },
+  {
+   "id": "p12",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 지난 점검 이후 신규 정보 찾지 못함. 2026년 4분기 455MW 목표를 이행했다는 자료가 없고, 발전소 대기 허가·가스관 협약 최종 결과도 확인하지 못했다.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "연말 가동 목표(455MW) 도래",
+    "questions": [
+     "2026년 4분기 455MW 목표가 이행됐거나 새 일정이 발표됐나?",
+     "발전소 대기 허가와 가스관 협약(Z-2026-026)이 승인됐나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "Millard County가 CUP(Z-2025-048)과 가스관 협약(Z-2026-026)을 최종 승인했나?",
+      "a": "일부 — CUP은 카운티 위원회가 승인했다는 KSL 인용(검색 요약, 날짜 미확인). 가스관 협약은 아직"
+     },
+     {
+      "q": "2026년 4분기 455MW 목표에 맞춘 실제 장비 반입·공사가 있나?",
+      "a": "아직 — 확인 자료 없음"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "조건부 사용허가(CUP)가 위원회 승인까지 끝났는지, 계획위원회 권고까지인지 자료마다 다름."
+   ]
+  },
+  {
+   "id": "p13",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "3",
+   "stage_now": "X",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 카운티 위원회가 10/27(약 238에이커)과 10/28(약 554에이커) 재지정 신청을 모두 2대2로 부결했다. 3월에 승인된 34에이커만 남아 있고, 12/17 지역 보도는 앞으로가 불확실하며 개발사가 문의에 답하지 않는다고 전했다.",
+   "holds": [
+    "대형 부지 재지정 2건 부결(2대2, 뒤늦게 확인)",
+    "신규 신청 모라토리엄 1년(7월 채택)"
+   ],
+   "events": [
+    {
+     "date": "2026-10-27",
+     "kind": "인허가",
+     "title_ko": "DeSoto County 위원회, DCIP 약 238에이커 재지정 2대2로 부결(뒤늦게 확인)",
+     "detail_ko": [
+      "위원 1명이 이해충돌 가능성으로 회피해 동수가 됐고, 동수는 부결이다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "WGCU (2026-10-28)",
+       "u": "https://www.wgcu.org/government-politics/2026-10-28/desoto-county-rejects-data-center-rezoning-with-another-vote-ahead"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-10-28",
+     "kind": "인허가",
+     "title_ko": "DCIP 약 554에이커(3F Ranch) 재지정도 부결(뒤늦게 확인)",
+     "detail_ko": [
+      "계획위원회는 앞서 4대1로 부결을 권고했다.",
+      "3월 승인된 34에이커는 이번 부결 대상이 아니다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "WGCU (2026-10-29)",
+       "u": "https://www.wgcu.org/top-story/2026-10-29/desoto-data-center-proposal-blocked-again-wednesday-night"
+      },
+      {
+       "t": "Business Observer (2026-12-17)",
+       "u": "https://www.businessobserverfl.com/news/2026/dec/17/desoto-county-data-center-plans-uncertain/"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "재지정 부결 — 재신청·소송 여부",
+    "questions": [
+     "DCIP가 재신청·이의·소송 계획을 밝혔나?",
+     "34에이커 첫 부지의 부지계획·착공 신청이 있었나?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "800에이커+ 재지정 신청의 계획위원회·카운티 위원회 심리일은?",
+      "a": "10/27·28 표결로 모두 부결"
+     },
+     {
+      "q": "첫 34에이커 부지의 부지계획 승인·착공 신청이 있었나?",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "두 번째 표결일이 자료마다 10/28과 10/29로 엇갈림(10/28 기사에 '수요일 예정').",
+    "부지 면적 합계가 826에이커·1,315에이커 등 자료마다 다름.",
+    "단계 '불확실'은 4GW 구상에 필요한 부지 대부분이 용도 승인을 받지 못한 것을 기준으로 적음."
+   ]
+  },
+  {
+   "id": "p14",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "2",
+   "stage_now": "2",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 지난 점검 이후 신규 정보 찾지 못함. ERCOT 감사 결과의 탈락 명단은 비공개여서 이 부지의 통과 여부를 알 수 없다. 2028년 계획이며 임차인은 확인되지 않는다.",
+   "holds": [
+    "ERCOT Batch Zero 통과 여부 미확인(명단 비공개)"
+   ],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "Tract 부지가 ERCOT 감사 대상 대형부하 대기열에 있나?",
+      "a": "아직 — 12/10 감사 결과는 이름 비공개, 회사 발표 없음"
+     },
+     {
+      "q": "현장 가스발전 TCEQ 신청이 접수돼 있나?",
+      "a": "아직"
+     },
+     {
+      "q": "임차인이나 착공 발표가 있었나?",
+      "a": "아직"
+     },
+     {
+      "q": "단계 2 → X 후보 — 회사·정부 문서 또는 다른 언론 2곳으로 확인되나?",
+      "a": "아직 — 근거 없음"
+     }
+    ],
+    "close": true,
+    "close_why": "4주 넘게 새 소식 없음 — 잠잠"
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p15",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준: 펜실베이니아 DEP가 대기 허가 신청(PA-04-00953A)을 심사 중이다. 12/3 공청회를 열었고 의견 접수는 12/14 끝났으며 결정은 확인하지 못했다. 신청 내용은 Bloom 연료전지 1.2GW(보도)이고 임차인 발표는 없다.",
+   "holds": [
+    "DEP 대기 허가 미결정(의견 접수 12/14 마감)"
+   ],
+   "events": [
+    {
+     "date": "2026-12-03",
+     "kind": "인허가",
+     "title_ko": "DEP, Shippingport 데이터센터 대기 허가 공청회 개최 — 의견 접수 12/14 마감",
+     "detail_ko": [
+      "DEP는 대기 허가 신청 PA-04-00953A에 대한 설명회·청문을 열었다.",
+      "신청은 1.2GW 규모의 Bloom Energy 고체산화물 연료전지로, 회사가 9월 착공 때 말한 2GW와 다르다(보도)."
+     ],
+     "grade": 1,
+     "src": [
+      {
+       "t": "PA DEP 공지 (2026-12-02)",
+       "u": "https://www.pa.gov/agencies/dep/newsroom/2026-12-02-dep-to-host-public-meeting-and-hearing-on-proposed-aligned-ai-data-center"
+      },
+      {
+       "t": "Pittsburgh Post-Gazette (2026-12-04)",
+       "u": "https://www.post-gazette.com/business/technology/shippingport-data-center-bloom-BRRYDCXZFBEW5AH3VMMDAHPNSU/"
+      }
+     ],
+     "rumor": false
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "DEP 결정 대기",
+    "questions": [
+     "DEP가 대기 허가를 발급했나?",
+     "임차인이 발표됐나?",
+     "첫 가동 목표 시점은?"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "임차인(하이퍼스케일러)이 발표됐나?",
+      "a": "아직"
+     },
+     {
+      "q": "현장 가스발전의 펜실베이니아 DEP 대기 허가는 받았나?",
+      "a": "아직 — 심사 중(연료전지 1.2GW 신청)"
+     },
+     {
+      "q": "첫 가동 목표 시점은?",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "발전 방식은 연료전지(DEP 신청 보도)로 확인 — 앞서 적은 '가스 발전기 2기' 설명과 다름."
+   ]
+  }
+ ]
+}

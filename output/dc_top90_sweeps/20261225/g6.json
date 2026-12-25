@@ -1,0 +1,744 @@
+{
+ "group": "g6",
+ "checked_at": "2026-12-25",
+ "window": [
+  "2026-10-30",
+  "2026-12-25"
+ ],
+ "projects": [
+  {
+   "id": "p76",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 10/30 이후 새 소식 찾지 못함. 첫 건물 골조 완료와 공사 진행이 가장 최근 확인 내용.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p77",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 공사 중. 텍사스 PUC가 12/3 전용 가스발전소(McCloud 366MW, 약 $5억)를 비용을 다른 고객에게 넘기지 않는 조건으로 승인(보도). 합작 거래 종결과 TCEQ 대기 허가는 확인하지 못함.",
+   "holds": [
+    "McCloud TCEQ 대기 허가 상태 1차 자료 미확인"
+   ],
+   "events": [
+    {
+     "date": "2026-12-03",
+     "kind": "전력",
+     "title_ko": "텍사스 PUC, Meta 데이터센터용 366MW 가스발전소 조건부 승인",
+     "detail_ko": [
+      "텍사스 PUC가 엘패소전력의 McCloud 가스발전소 건설을 승인.",
+      "다른 요금 납부자에게 비용을 넘길 수 없고 Meta가 발전소 비용 전부를 부담. 바꾸려면 정식 다툼 절차가 필요.",
+      "2027년 가동, 최장 5년 동안 전력망과 분리해 운영하는 계획. PUC 명령문 원문은 열지 않음."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Utility Dive (2026-12-04)",
+       "u": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/"
+      },
+      {
+       "t": "Baxtel",
+       "u": "https://baxtel.com/news/texas-puc-approves-366mw-gas-plant-for-meta-s-el-paso-data-center"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "PUC 승인은 나왔고 합작 거래 종결·TCEQ 허가가 남음",
+    "questions": [
+     "BlackRock 합작·$125억 채권 거래 종결 확인",
+     "McCloud TCEQ 대기 허가 번호·발급일",
+     "PUC 최종 명령문(59076 추정)의 조건 원문"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "PUC 위원 표결 일정과 결과",
+      "a": "답 나옴 — 12/3 승인, 비용 전가 금지 조건 포함(Utility Dive)"
+     },
+     {
+      "q": "BlackRock 합작 거래 종결 여부",
+      "a": "아직 — 7월 '며칠 내 종결' 발표 이후 확인 자료 없음"
+     },
+     {
+      "q": "McCloud TCEQ 대기 허가",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "META",
+    "BLK"
+   ],
+   "data_issues": []
+  },
+  {
+   "id": "p78",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "2",
+   "stage_now": "2",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 알래스카 DNR이 11/10 50년 토지 임대 최종 결정에 서명(보도). 착공 전이며 습지 허가·대기 허가 등이 남음. 착공일은 공개되지 않음.",
+   "holds": [
+    "연방 습지 허가·주 대기 허가 등 후속 인허가 대기",
+    "최종 결정 재심 요청·소송 여부 미확인"
+   ],
+   "events": [
+    {
+     "date": "2026-11-10",
+     "kind": "인허가",
+     "title_ko": "알래스카 DNR, STAK 에너지 캠퍼스 50년 토지 임대 최종 승인",
+     "detail_ko": [
+      "DNR 국장이 최종 결정에 서명. 약 715에이커, 현장 가스발전, 주 전력망과 연결하지 않는 설계.",
+      "초기 부지 작업비 약 $5억, 공사 기간 6년으로 보도. 자금은 민간 조달이라고만 하고 투자자는 미공개.",
+      "ExxonMobil 알래스카와 15년 가스 구매 계약이 있다고 보도(계약 날짜 미확인). 20일 재심 기간 뒤 소송 가능."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Alaska Public Media (2026-11-11)",
+       "u": "https://alaskapublic.org/news/economy/energy/2026-11-11/alaska-approves-50-year-land-lease-for-large-natural-gas-powered-data-center-in-the-arctic"
+      },
+      {
+       "t": "Alaska Beacon (2026-11-11)",
+       "u": "https://alaskabeacon.com/2026/11/11/alaska-approves-50-year-land-lease-for-large-natural-gas-powered-data-center-in-the-arctic/"
+      },
+      {
+       "t": "Anchorage Daily News (2026-11-11)",
+       "u": "https://www.adn.com/business-economy/2026/11/11/alaska-approves-50-year-land-lease-for-large-natural-gas-powered-data-center-in-the-arctic/"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "임대 최종 승인 뒤 재심·후속 허가·착공이 남음",
+    "questions": [
+     "재심 요청·소송이 제기됐는지",
+     "주 대기 허가·연방 습지 허가 신청과 발급",
+     "착공 일정과 자금 조달처"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "DNR 최종 결정 발표 여부·날짜",
+      "a": "답 나옴 — 11/10 승인"
+     },
+     {
+      "q": "2026년 여름 착공 계획이 미뤄졌는지",
+      "a": "답 나옴(해석) — 승인이 11월이라 여름 착공은 없었고 새 착공일은 미공개"
+     },
+     {
+      "q": "자금·가스 공급 계약 공개",
+      "a": "일부 — ExxonMobil 15년 가스 계약 보도, 투자자는 미공개"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "공사 기간 6년 보도와 기존 '2028년 말 가동 목표'가 맞지 않을 수 있음"
+   ]
+  },
+  {
+   "id": "p79",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "2",
+   "stage_now": "2",
+   "stage_candidate": "1",
+   "status_ko": "2026-12-25 기준 공사가 시작된 것으로 볼 자료가 있음(2026-02 ABC57 '약 10% 진행', 05-30 WVPE '공사 진행 중'). 다만 7/29 WNDU는 착공을 늦가을~2027년 초로 예상해 서로 어긋남. 10/30 이후 새 소식은 찾지 못함.",
+   "holds": [
+    "추가 데이터센터 금지안(9/22 표결 예정) 결과 미확인 — 보도상 기존 Microsoft 사업에는 적용 안 됨"
+   ],
+   "events": [
+    {
+     "date": "2026-02-18",
+     "kind": "공사",
+     "title_ko": "카운티 '사업은 약 10% 진행', 수직 공사는 2026년 중 시작 계획",
+     "detail_ko": [
+      "뒤늦게 확인. Microsoft는 일부 건물을 2027년 중반까지 가동할 것으로 예상한다고 보도.",
+      "냉각 방식과 Juday Creek 영향은 당시 미정."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "ABC57 (2026-02-18)",
+       "u": "https://abc57.com/news/county-provides-update-on-microsoft-data-center-development"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-05-30",
+     "kind": "공사",
+     "title_ko": "WVPE '그레인저 Microsoft 데이터센터 공사 진행 중'",
+     "detail_ko": [
+      "뒤늦게 확인. 초기 공사 단계에서 살수차로 먼지를 잡는다고 보도."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "WVPE (2026-05-30)",
+       "u": "https://www.wvpe.org/wvpe-news/2026-05-30/st-joseph-county-officials-respond-to-data-center-construction-concerns"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-08-27",
+     "kind": "모라토리엄",
+     "title_ko": "카운티 의원 5명(과반), 추가 대형 데이터센터 금지안 제출",
+     "detail_ko": [
+      "뒤늦게 확인. Amazon·Microsoft 시설이 끝난 뒤의 신규 대형 데이터센터를 막는 안이며 9/22 표결 예정이었음.",
+      "표결 결과는 찾지 못함."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "WVPE (2026-08-27)",
+       "u": "https://www.wvpe.org/wvpe-news/2026-08-27/new-data-center-ban-has-majority-st-joe-county-council-support"
+      },
+      {
+       "t": "ABC57 (2026-08-27)",
+       "u": "https://abc57.com/news/republican-st-joseph-county-council-members-file-to-stop-hyperscale-data-center-growth-in-county"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "단계 1 후보와 금지안 결과 확인",
+    "questions": [
+     "실제 착공(토공·수직 공사)을 확인하는 최신 자료",
+     "9/22 금지안 표결 결과",
+     "11/12 회의에서 이 사업 관련 표결이 있었는지"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "5월 부지 정지 시작 여부",
+      "a": "답 나옴(보도 1곳) — 5/30 WVPE '공사 진행 중'"
+     },
+     {
+      "q": "의회 최종 승인·모라토리엄 결과",
+      "a": "일부 — 본 용도변경은 2024-05 의회 승인 보도(WVPE), 11/12 표결은 확인 못함, 금지안 결과 미확인"
+     },
+     {
+      "q": "11~12월 수직 공사 착수",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "MSFT"
+   ],
+   "data_issues": [
+    "카운티 의회의 본 용도변경은 2024년 5월에 이미 승인됐다는 보도(WVPE)가 있어 앞서 적은 '의회 최종 승인 대기'는 지움.",
+    "공사 중이라는 보도(ABC57·WVPE)와 착공이 늦가을~2027년 초라는 보도(WNDU 7/29)가 어긋남 — 단계는 그대로 두고 후보로만 둠."
+   ]
+  },
+  {
+   "id": "p80",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 10/30 이후 새 소식 찾지 못함. 2026-02 착공 후 공사 중, 가동 목표 2027년 말~2028년 초(보도).",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "META"
+   ],
+   "data_issues": []
+  },
+  {
+   "id": "p81",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 10/14 부지계획 승인 뒤 새 진척 소식 찾지 못함. 공사 중 상태. 주민 소환 투표일·결과는 확인하지 못함.",
+   "holds": [
+    "타운십 이사회 소환 운동(투표일 미확인)"
+   ],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [
+     "소환 투표 일정·결과"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "MPSC 명령문 조건 수치",
+      "a": "아직(1차 명령문 미열람)"
+     },
+     {
+      "q": "소환 투표 일정",
+      "a": "아직"
+     },
+     {
+      "q": "수직 공사 시작 시점",
+      "a": "아직"
+     }
+    ],
+    "close": true,
+    "close_why": "4주 넘게 새 소식 없음 — 잠잠"
+   },
+   "tickers_touched": [
+    "GOOGL",
+    "DTE"
+   ],
+   "data_issues": [
+    "'공사 중단'이라는 제목의 업계 기사가 있으나 날짜와 근거를 확인하지 못해 반영하지 않음."
+   ]
+  },
+  {
+   "id": "p82",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 육군과 조건부 선정 상태. 12/6 Salt Lake Tribune에 따르면 최종 임대 합의는 아직 없음.",
+   "holds": [],
+   "events": [
+    {
+     "date": "2026-12-06",
+     "kind": "기타",
+     "title_ko": "Dugway 데이터센터, 최종 합의 아직 없음",
+     "detail_ko": [
+      "Tooele 카운티는 조건부 승인 상태라고 밝히고 CyrusOne은 육군과 절차를 진행 중이라고만 답함.",
+      "전력·물 공급 방식은 공개되지 않음."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Salt Lake Tribune (2026-12-06)",
+       "u": "https://sltrib.com/news/2026/12/06/us-army-eyes-another-utah-base/"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p83",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "2",
+   "stage_now": "2",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 2026-05 이후 새 자료 찾지 못함(검색 2회). 와코의 ETJ 해제 처리, 편입, 가스발전 허가는 미확인.",
+   "holds": [
+    "와코 ETJ 해제·레이시레이크뷰 편입 미확인, 용수는 와코 협력 필요"
+   ],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [
+     "ETJ 해제·편입 처리",
+     "가스발전 TCEQ 허가 신청"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "와코 ETJ 해제 처리",
+      "a": "아직"
+     },
+     {
+      "q": "편입 완료",
+      "a": "아직"
+     },
+     {
+      "q": "TCEQ 허가·9/21 동결 영향",
+      "a": "허가 신청 자료 없음. 동결 자체는 11/17 TCEQ 심사 재개로 해소(1/19 이후 재중단 가능성)"
+     }
+    ],
+    "close": true,
+    "close_why": "4주 넘게 새 소식 없음 — 잠잠(편입 관련 소식이 나오면 다시 열기)"
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p84",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 펜실베이니아 환경청이 12/4 Amazon의 Salem Township(Luzerne) 부지 등에 대해 법적 구속력 있는 동의명령에 서명. 2026년 현장 공사 진척의 새 자료는 찾지 못함.",
+   "holds": [],
+   "events": [
+    {
+     "date": "2026-12-04",
+     "kind": "인허가",
+     "title_ko": "PA 환경청, Amazon Salem Township 부지 등 GRID 조건 동의명령 체결",
+     "detail_ko": [
+      "Amazon 3개 부지(Salem Township 포함)와 QTS 1개 부지에 4건 서명.",
+      "새 발전·송전 비용을 개발사가 전액 부담하고 2036년까지 청정에너지 32%, 위반 시 하루 $25,000 벌금.",
+      "Amazon은 Salem·Falls 부지와 연계해 5년간 전기요금 완화에 $3억을 추가로 내기로 함."
+     ],
+     "grade": 1,
+     "src": [
+      {
+       "t": "PA DEP 보도자료 (2026-12-04)",
+       "u": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts"
+      }
+     ]
+    }
+   ],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "AMZN"
+   ],
+   "data_issues": [
+    "동의명령의 Salem Township 부지가 이 캠퍼스라는 연결은 위치가 같다는 데 근거함(보도자료에 '서스쿼해나'라는 이름은 없음)."
+   ]
+  },
+  {
+   "id": "p85",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "X",
+   "stage_now": "X",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 집계 사이트 항목(Cleanview 933MW '계획') 외 새 자료 찾지 못함.",
+   "holds": [
+    "뉴욕 50MW 이상 DC 환경허가 보류(7/14~) — 해당 여부 미확인"
+   ],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p86",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "2",
+   "stage_now": "2",
+   "stage_candidate": "X",
+   "status_ko": "2026-12-25 기준 주 환경당국(DEP) 허가 발급을 확인하지 못했다. 추적 사이트 1곳은 현장 가스발전소를 계획에서 뺀 뒤 2026년 초부터 멈춘 상태라고 적는다.",
+   "holds": [
+    "DEP 신청서 재제출 이후 처리 미확인",
+    "임차인 미확정",
+    "주 행정명령에 따라 DEP 동의명령·지방 승인 전에는 허가 심사 안 함"
+   ],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "사업이 멈췄다는 추적 사이트 표시의 사실 확인 필요",
+    "questions": [
+     "가스발전소 계획 철회와 사업 중단이 사실인지",
+     "DEP 신청·심사 상태"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "WTRG"
+   ],
+   "data_issues": [
+    "멈춤 표시는 추적 사이트 1곳뿐이고 실제 날짜를 알 수 없어 사건으로 적지 않음."
+   ]
+  },
+  {
+   "id": "p87",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 공사 중. 전력 공급용 ATC 송전 사업은 8/6 위스콘신 PSC가 서류 완비 판정을 취소하고 ATC가 9월 다시 신청해 심사가 처음부터 진행 중(분석 업체는 전력 지연 위험을 지적, 회사 공식 일정 변경은 확인 못함).",
+   "holds": [
+    "ATC 송전 사업(137-CE-221) 재심사 중 — 완비 판정·승인 미확인",
+    "TID 5 소송 서면 기각·항소 여부 미확인"
+   ],
+   "events": [
+    {
+     "date": "2026-08-06",
+     "kind": "전력",
+     "title_ko": "위스콘신 PSC, ATC 송전 사업 신청의 '서류 완비' 판정 취소",
+     "detail_ko": [
+      "뒤늦게 확인. ATC가 경로 변경 등 수정 자료를 수백 건 내 심사 범위가 불분명하다는 이유.",
+      "9/10 본안 판단 없이 사건 종료(보도). PSC 보도자료 원문은 열지 않음."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Wisconsin Public Radio (Urban Milwaukee, 2026-08-07)",
+       "u": "https://urbanmilwaukee.com/2026/08/07/regulators-force-do-over-for-1-7-billion-data-center-power-line-plan/"
+      },
+      {
+       "t": "WTMJ (2026-08-07)",
+       "u": "https://wtmj.com/news/2026/08/07/state-regulators-deliver-massive-setback-to-port-washington-data-center-power-lines/"
+      },
+      {
+       "t": "PSC 보도자료(미열람)",
+       "u": "https://psc.wi.gov/Documents/PressReleases/08.06.26PressRelease.PDF"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-08-17",
+     "kind": "소송",
+     "title_ko": "Oracle, 데이터센터 재무보증 요건 다툰 PSC 상대 소송 취하",
+     "detail_ko": [
+      "뒤늦게 확인. PSC는 We Energies 지역 개발사에 S&P A- 이상 신용등급 또는 현금·신용장을 요구.",
+      "Oracle은 당시 BBB-로 요건에 못 미침. 요건은 그대로 남음."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Wisconsin Public Radio (2026-08-17)",
+       "u": "https://www.wpr.org/news/oracle-drops-wisconsin-suit-financial-requirements-data-centers"
+      }
+     ],
+     "rumor": true
+    },
+    {
+     "date": "2026-09-18",
+     "kind": "전력",
+     "title_ko": "ATC, 송전 사업 다시 신청 — $24.8억~27.2억",
+     "detail_ko": [
+      "뒤늦게 확인. 이 중 약 $11억의 계통 안정 설비는 Oracle이 낸다고 신청서에 적힘(연방 규제기관 판단에 달림).",
+      "분석 업체 Aterio는 심사가 길어지면 일부 공급 2028-06, 1.3GW 전체 2029-04로 밀릴 수 있다고 추정(회사 일정 아님)."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Urban Milwaukee/WPR (2026-09-18)",
+       "u": "https://urbanmilwaukee.com/2026/09/18/atcs-reworked-port-washington-transmission-line-could-be-wisconsins-costliest-ever/"
+      },
+      {
+       "t": "TechRadar (2026-10-04)",
+       "u": "https://www.techradar.com/pro/a-meaningful-risk-oracles-massive-1-3-gw-wisconsin-ai-campus-faces-severe-power-delays-as-grid-review-restarts-pushing-customer-delivery-past-2027"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "송전 재심사가 가동 시점을 좌우, TID 소송도 남음",
+    "questions": [
+     "ATC 재신청(137-CE-221)의 완비 판정·공청회·결정 일정",
+     "Vantage·Oracle이 가동 시점 변경을 밝혔는지",
+     "TID 5 소송 서면 기각·항소 여부",
+     "조례 소송 항소장 제출 여부"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "TID 5 서면 기각·항소",
+      "a": "아직"
+     },
+     {
+      "q": "MMAC 항소장",
+      "a": "아직"
+     },
+     {
+      "q": "첫 건물 전력 공급 시점",
+      "a": "아직 — 송전 재심사로 지연 위험"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "ORCL"
+   ],
+   "data_issues": [
+    "ATC 재신청일이 9/18과 9/14로 엇갈림.",
+    "위스콘신 PSC 페이지를 열지 못해 재심사의 현재 단계를 확인하지 못함."
+   ]
+  },
+  {
+   "id": "p88",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 10/30 이후 새 소식 찾지 못함. 1단계 300MW 2027년 1분기 목표(보도)가 최신.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p89",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 TCEQ 기록상 9/23 9·10동 공사 빗물 허가가 나옴(Public Citizen 정리). 현장 발전소 대기 허가 182126 발급은 확인하지 못함. TCEQ 심사는 11/17 재개.",
+   "holds": [
+    "현장 발전소 대기 허가 182126 발급 미확인",
+    "새 주지사 취임(1/19) 뒤 재중단 공약"
+   ],
+   "events": [
+    {
+     "date": "2026-09-23",
+     "kind": "인허가",
+     "title_ko": "TCEQ, 애빌린 9·10동 공사 빗물 허가 발급",
+     "detail_ko": [
+      "뒤늦게 확인. 신청인은 DPR PCL 합작사, 위치는 5502 Spinks Rd.",
+      "주지사의 9/21 중단 지시 뒤에도 당일 발급됐다고 시민단체가 지적. 이 허가는 대기 허가와 별개."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Public Citizen 정리(TCEQ 기록 인용, 작성일 미표기)",
+       "u": "https://www.citizen.org/wp-content/uploads/Summary_-Data-Center-Permits-Issued-by-TCEQ-After-9_21_2026.pdf"
+      }
+     ],
+     "rumor": true
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "발전소 대기 허가 발급이 남음",
+    "questions": [
+     "대기 허가 182126 발급 여부",
+     "ERCOT 감사·Batch Zero 결과에 이 부지가 영향을 받는지"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "허가 182126 발급",
+      "a": "아직 — 2026-08 예비 결정 문서 명칭만 검색에서 확인(원문 미열람)"
+     },
+     {
+      "q": "TCEQ 10/19 이행 보고 내용",
+      "a": "보고 내용은 미확인, 11/17 심사 재개로 질문 의미 소멸"
+     },
+     {
+      "q": "ERCOT 감사 대상",
+      "a": "아직 — 12/10 탈락 18곳 이름 비공개"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "MSFT"
+   ],
+   "data_issues": [
+    "빗물 허가 주소(5502 Spinks Rd)와 대기 허가 신청 주소(615 FM 2404)가 다름"
+   ]
+  },
+  {
+   "id": "p90",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "X",
+   "stage_now": "C",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 5/27 부결 이후 재신청·소송 보도 찾지 못함. 추적 사이트는 '철회'로 표시.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "Tract 재신청·소송",
+      "a": "아직(없음) — 검색에서 확인된 소송은 Goochland의 다른 부지"
+     }
+    ],
+    "close": true,
+    "close_why": "4주 넘게 새 소식 없음 — 잠잠(부결 뒤 7개월)"
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  }
+ ]
+}

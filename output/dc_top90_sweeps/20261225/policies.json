@@ -1,0 +1,811 @@
+{
+ "checked_at": "2026-12-25",
+ "policies": [
+  {
+   "id": "pol-tx-audit",
+   "scope": "TX",
+   "title_ko": "ERCOT 대형부하(데이터센터) 연결 감사 — 18곳 탈락, 통과한 기본 부하만 승인 재개",
+   "status_ko": "감사 종료, 연결 승인은 일부 재개(2026-12-18 기준, 보도). 12/10 ERCOT 보고서에서 대형 전력 사용자 18곳(11,237MW)이 첫 연결 심사 묶음(Batch Zero)에서 탈락했고 이름은 공개되지 않았다. 12/18부터 감사를 통과한 '기본 부하'만 연결 승인을 다시 받을 수 있다. 나머지는 2027년 4~10월 연구를 거쳐 2027-10-08에 결과가 나온다(보도 1곳)",
+   "effect": "restrict",
+   "applies_to_ko": "ERCOT 연결 절차(Batch Zero)에 들어간 데이터센터 전부(약 250~300건). 검증 탈락 시 연결 거부. 25MW 이상 DC·암호화폐 시설은 지역사회 영향 검토도 받음. 이미 전력 공급 중인 시설은 대상 아님(확인된 범위)",
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "what_ko": "ERCOT 감사 보고서 제출 — 18곳 11,237MW 탈락, 대부분 통과. 탈락 이름 비공개",
+     "grade": 3,
+     "src": [
+      {
+       "t": "San Angelo LIVE·APPA 보도(2026-12)"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "what_ko": "Batch Zero 일정 보도 — 연구 2027년 4~10월, 결과 2027-10-08, 약정 마감 12/7",
+     "grade": 3,
+     "src": [
+      {
+       "t": "2026-12-17 PUCT 회의 보도"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "what_ko": "ERCOT, 감사를 통과한 기본 부하의 연결 승인 재개 공지",
+     "grade": 3,
+     "src": [
+      {
+       "t": "ERCOT 공지 보도(2026-12-18)"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "2027-01-19",
+     "what_ko": "새 주지사 Hinojosa 취임 — 승인 중단을 다시 명령하는지"
+    },
+    {
+     "date": "2027-10-08",
+     "what_ko": "(2027년) Batch Zero 연구 결과 발표(보도 1곳)"
+    },
+    {
+     "date": "",
+     "what_ko": "탈락한 18곳의 이름·재신청 여부"
+    }
+   ]
+  },
+  {
+   "id": "pol-tx-tceq-freeze",
+   "scope": "TX",
+   "title_ko": "텍사스 환경청(TCEQ) 데이터센터 인허가 — 9/21 중단, 11/17 심사 재개",
+   "status_ko": "심사 재개(2026-11-17 보도). 주지사실이 11/13 '지역 영향 정보 수집이 끝났다'고 알린 뒤 TCEQ가 평소 절차로 돌아갔다. 재개 뒤 SpaceX·CloudBurst·Atlas 가스발전 약 3,500MW 허가가 나왔다는 시민단체 집계가 있고, 12/16에는 셰브런 Kilby 발전소(마이크로소프트 데이터센터용)가 승인됐다(보도). 새 주지사가 취임 뒤 다시 멈추겠다고 공약해, 열린 기간이 짧을 수 있다(해석)",
+   "effect": "watch",
+   "applies_to_ko": "텍사스 데이터센터와 그 부속 시설(자가발전·가스 발전기 대기 허가, 공사 빗물 허가 등)의 TCEQ 인허가. 이미 받은 허가의 효력·공사 중단 여부는 건별로 다름",
+   "timeline": [
+    {
+     "date": "2026-11-17",
+     "what_ko": "TCEQ, 데이터센터 인허가 심사 재개(11/13 주지사실 통보 근거)",
+     "grade": 3,
+     "src": [
+      {
+       "t": "Texas Tribune (2026-11-17)"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-18",
+     "what_ko": "Public Citizen: 공지 없이 재개, SpaceX·CloudBurst·Atlas 가스발전 약 3,500MW 허가 집계",
+     "grade": 3,
+     "src": [
+      {
+       "t": "Public Citizen",
+       "u": "https://www.citizen.org/news/lame-duck-data-center-rush-texas-regulator-restarts-data-center-permitting-without-telling-the-public/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "what_ko": "TCEQ, 셰브런 Kilby 가스발전소 대기허가 승인",
+     "grade": 3,
+     "src": [
+      {
+       "t": "Transport Topics",
+       "u": "https://www.ttnews.com/articles/texas-chevron-gas-plant-microsoft"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "2027-01-19",
+     "what_ko": "새 주지사 취임 — 인허가 재중단 명령 여부"
+    },
+    {
+     "date": "",
+     "what_ko": "2027년 1월: 텍사스 주의회 개회 — 데이터센터 지역 동의 규칙·세금 혜택 폐지 법안"
+    }
+   ]
+  },
+  {
+   "id": "pol-tx-puct-large-load",
+   "scope": "TX",
+   "title_ko": "PUCT 대형부하(75MW 이상) 규칙 — 연결 담보·연구비(9/18)와 최소 요금 15년(12/17)",
+   "status_ko": "연결 규칙(9/18)에 이어 요금 규칙도 채택(2026-12-17, 보도). 75MW 이상 새 전력 사용자는 계약 전력의 최소 85%에 해당하는 요금을 180개월(15년) 동안 낸다. 2026-10-08까지 전기를 받지 않은 새 연결·증설이 대상이라는 해설이 있고(1곳), 시행일은 2027-01-06으로 보도됐다",
+   "effect": "cost",
+   "applies_to_ko": "ERCOT 내 한 부지 75MW 이상 새 대형부하. 전기를 아직 받지 않은 기존 계약 사업에 어떻게 적용되는지는 확인하지 못함",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "what_ko": "PUCT, 대형부하 송전 요금 규칙(Project 58000) 5대0 채택 — 최소 85%, 180개월",
+     "grade": 3,
+     "src": [
+      {
+       "t": "2026-12-17 PUCT 회의 보도"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "2027-01-06",
+     "what_ko": "요금 규칙 시행(보도) — 이미 계약했지만 전기를 아직 받지 않은 사업에 어떻게 적용되는지"
+    }
+   ]
+  },
+  {
+   "id": "pol-tx-puc-ag-confidentiality",
+   "scope": "TX",
+   "title_ko": "PUCT, 데이터센터 위치 정보를 공개하지 않으려 법무장관실 상대 소송",
+   "status_ko": "소송 진행 중(2026-10-06 보도 기준). PUCT가 법무장관실을 상대로 트래비스 카운티 법원에 소송을 내, 데이터센터 377곳 조사에서 받은 시설별 카운티·물 계획 구역을 공개하지 않게 해 달라고 했다. 판결은 찾지 못했다",
+   "effect": "watch",
+   "applies_to_ko": "공개되면 감사 대상 DC 위치·명단이 드러날 수 있음",
+   "timeline": [
+    {
+     "date": "2026-10-05",
+     "what_ko": "PUCT, 시설별 위치 비공개를 위해 트래비스 카운티 법원에 소송(날짜는 '월요일' 보도로 계산)",
+     "grade": 3,
+     "src": [
+      {
+       "t": "KSAT (2026-10-06)",
+       "u": "https://www.ksat.com/news/texas/2026/10/06/texas-agency-sues-to-stop-release-of-data-center-records-that-it-says-could-aid-terrorists/"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "",
+     "what_ko": "법원 판단 — 공개되면 감사 대상 위치가 드러날 수 있음"
+    }
+   ]
+  },
+  {
+   "id": "pol-ny-eo-moratorium",
+   "scope": "NY",
+   "title_ko": "호컬 주지사 행정명령: 50MW 이상 DC 주 환경허가 최대 1년 보류",
+   "status_ko": "발효 중(2026-12-25 기준). 정해진 종료일은 없고, 최종 환경영향 보고서가 나올 때까지 이어진다. 의회를 통과한 20MW 이상 1년 중단 법안(S10642)은 12/17까지 서명되지 않았고 주지사가 의회와 협의 중이라고 보도됐다",
+   "effect": "freeze",
+   "applies_to_ko": "명령 전 계류·미완성 신청 포함 50MW 이상 DC 신설·증설의 DEC 재량 허가. 필요한 허가를 이미 받은 사업은 제외. 지방 인허가는 대상 아님. 제조·의료·교육·연구 주용도 시설 제외",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "what_ko": "법안 S10642(20MW 이상 1년 중단) 미서명 — 주지사가 의회와 협의 중",
+     "grade": 3,
+     "src": [
+      {
+       "t": "States Newsroom 보도(2026-12-17, 검색 요약)"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "2026-12-31",
+     "what_ko": "S10642 서명·거부 결정 기한(보도)"
+    },
+    {
+     "date": "",
+     "what_ko": "환경영향 보고서(GEIS) 초안 공개와 공청회"
+    },
+    {
+     "date": "",
+     "what_ko": "2027년 7월: 당초 예상한 최장 1년 시점"
+    }
+   ]
+  },
+  {
+   "id": "pol-nm-green-chile",
+   "scope": "NM",
+   "title_ko": "Project Jupiter 가스관 — 주 토지청 반려(7월), 주 땅을 피한 노선으로 연방 승인(12/17)",
+   "status_ko": "연방 승인(2026-12-17). FERC가 약 17.7마일 가스관을 5대0으로 승인했고, 노선은 주 소유지를 피해 간다. 발전소 대기허가는 아직 없다. 새 주지사 Haaland는 취임 첫날 데이터센터 중단 행정명령을 내겠다고 공약했다(명령문은 아직 없음)",
+   "effect": "watch",
+   "applies_to_ko": "Project Jupiter(오라클, 약 2.5GW) 자가발전용 약 17.7마일 가스관. 7월에 막혔던 것은 그중 주 소유지 약 0.6마일 구간",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "what_ko": "FERC, Project Jupiter용 가스관 5대0 승인 — 주 소유지를 피하는 노선",
+     "grade": 3,
+     "src": [
+      {
+       "t": "Albuquerque Journal",
+       "u": "https://www.abqjournal.com/business/feds-approve-pipeline-to-fuel-project-jupiter-data-center/3183295"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "",
+     "what_ko": "2027년 1월: 새 주지사 취임 — 데이터센터 중단 행정명령 여부와 적용 범위"
+    },
+    {
+     "date": "",
+     "what_ko": "발전소 대기허가 공개 심리 새 날짜"
+    }
+   ]
+  },
+  {
+   "id": "pol-pa-eo-2026-05",
+   "scope": "PA",
+   "title_ko": "샤피로 주지사 행정명령 2026-05: 25MW 초과 DC 인허가·세금면제에 전력비 전액 부담 등 GRID 조건",
+   "status_ko": "발효 중(2026-12-25 기준). 12/4 주 환경청이 첫 이행 협약으로 아마존 3곳·QTS 1곳과 법적 구속력 있는 동의명령을 맺었다. PUC의 대형부하 모범 요금(5월)은 권고안이라 강제력이 없다",
+   "effect": "restrict",
+   "applies_to_ko": "8/18 이후 DEP 허가 신청한 25MW 초과 DC(조건 동의 시 빠른 심사, 아니면 느린 트랙, 지방 승인 전 허가 안 냄). 모든 DC를 패스트트랙에서 제외(개발 중 사업 포함). 8/18 이후 판매세 면제 신청 시 조건 이행 협약 필수. 8/18 시점 DEP 신청·전력계약 마친 사업은 일부 완화 가능. 기존 DC는 연례 보고",
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "what_ko": "주 환경청(DEP), 아마존 3곳·QTS 1곳과 동의명령 체결 — 전력비 부담 등 조건을 법적 의무로",
+     "grade": 1,
+     "src": [
+      {
+       "t": "펜실베이니아 DEP",
+       "u": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "",
+     "what_ko": "다른 개발사와의 동의명령·PUC 대형부하 규칙 절차"
+    },
+    {
+     "date": "2027-07-01",
+     "what_ko": "(2027년) 기존 데이터센터 첫 연례 보고 기한"
+    }
+   ]
+  },
+  {
+   "id": "pol-in-local-moratoria",
+   "scope": "IN",
+   "title_ko": "인디애나 카운티·시 모라토리엄 확산, 인디애나폴리스(매리언 카운티) 2027년 말까지 신규 DC 중단",
+   "status_ko": "발효 중(2026-12-25 기준). 8월 말 집계로 한시 중단 24곳, 금지 3곳. 그 뒤 새 집계는 찾지 못했다",
+   "effect": "freeze",
+   "applies_to_ko": "매리언 카운티 신규 DC 승인. 이미 승인된 DC Blox, Metrobloks, Sabey 3건은 제외(주법상 기존 승인 보호). 다른 카운티는 각 조례별",
+   "timeline": [
+    {
+     "date": "2026-08-27",
+     "what_ko": "주 전체 집계 — 한시 중단 24곳, 금지 3곳",
+     "grade": 3,
+     "src": [
+      {
+       "t": "Indiana Public Media (2026-08-27)",
+       "u": "https://www.ipm.org/news/2026-08-27/indiana-counties-increasingly-turn-to-local-restrictions-as-data-center-development-grows"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "",
+     "what_ko": "추적 사업이 있는 카운티의 중단 여부·만료일"
+    },
+    {
+     "date": "2027-12-31",
+     "what_ko": "(2027년) 매리언 카운티 중단 최소 종료일"
+    }
+   ]
+  },
+  {
+   "id": "pol-oh-sunbury-vote",
+   "scope": "OH",
+   "title_ko": "선버리 시 헌장 개정 주민투표: DC 전력 25MW 상한",
+   "status_ko": "가결(2026-11-03, 비공식 2,809대763). 시 헌장에 데이터센터 전력 25MW 상한이 들어간다. 아마존 20억 달러 캠퍼스가 직접 대상이다. Pataskala 안건도 가결됐다",
+   "effect": "restrict",
+   "applies_to_ko": "선버리 시 내 DC. 신규 기술단지에 계획된 아마존 데이터 서비스 20억달러 캠퍼스가 직접 대상. 시는 이미 1/31까지 DC 개발 모라토리엄 시행 중(연도 표기는 2027년으로 추정, 미확인)",
+   "timeline": [
+    {
+     "date": "2026-11-03",
+     "what_ko": "선버리 25MW 상한 가결(비공식 2,809대763), Pataskala도 가결",
+     "grade": 3,
+     "src": [
+      {
+       "t": "XenoSpectrum",
+       "u": "https://xenospectrum.com/en/us-data-center-ballot-measures-2026/"
+      },
+      {
+       "t": "Venable",
+       "u": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "",
+     "what_ko": "아마존 캠퍼스의 계획 축소·소송 여부"
+    }
+   ]
+  },
+  {
+   "id": "pol-state-moratorium-bills",
+   "scope": "US",
+   "title_ko": "주 단위 데이터센터 중단 — 시행된 법은 없고, 새 주지사 당선인 9명이 공약",
+   "status_ko": "주 전체를 멈추는 법이 새로 시행된 곳은 찾지 못했다(2026-12 기준, 뉴욕 법안은 서명 대기). 다만 11/3 선거 뒤 9개 주(TX·GA·OH·MI·NM·AK·KS·ME·WI)의 새 주지사 당선인이 데이터센터 중단을 공약했다는 법률사무소 정리가 나왔다. 계획 물량의 최대 45%가 걸린다는 분석가 추정이며, 실제 명령문은 아직 없다. 캔자스는 결과가 확정되지 않았다는 집계도 있다",
+   "effect": "watch",
+   "applies_to_ko": "법안 통과 시 해당 주 신규 DC 전반. 3월 기준 발의 주: GA, MD, MI, NH, NY, OK, SC, SD, VT, VA, WI(+PA·MN 예고)",
+   "timeline": [
+    {
+     "date": "2026-12",
+     "what_ko": "9개 주 당선인이 데이터센터 중단 공약 — 계획 물량 최대 45% 해당 추정, 명령문은 없음",
+     "grade": 3,
+     "src": [
+      {
+       "t": "Alston & Bird",
+       "u": "https://www.alston.com/en/insights/publications/2026/12/2026-elections-mean-data-center-development"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "",
+     "what_ko": "2027년 1월: 새 주지사 취임(1월)과 정기 의회 개회 — 행정명령·법안이 실제로 나오는 주 확인"
+    }
+   ]
+  },
+  {
+   "id": "pol-us-ballot-measures",
+   "scope": "US",
+   "title_ko": "11/3 지방 데이터센터 투표 — 제한안이 거의 모두 가결",
+   "status_ko": "개표 완료(2026-11-03, 대부분 비공식). 10개 주 41건(다른 집계 47건) 중 제한하는 안이 거의 모두 이겼다. 제한안이 진 곳은 노스다코타 Harwood(105대325) 한 곳으로 정리됐다. 볼더시티(NV)는 시 땅에 데이터센터를 허용하는 안을 약 71대29로 부결했다. 매디슨 카운티(IL)와 미시간 안건 결과는 찾지 못했다",
+   "effect": "restrict",
+   "applies_to_ko": "해당 지역의 새 데이터센터. 90개 목록의 사업이 직접 걸린 투표는 확인되지 않음(선버리 아마존 캠퍼스는 목록 밖)",
+   "timeline": [
+    {
+     "date": "2026-11-03",
+     "what_ko": "10개 주 41건 투표 — 제한안 대부분 가결(Emporia 4,346대2,891·El Dorado·Edgewater·Alhambra·Janesville 등)",
+     "grade": 3,
+     "src": [
+      {
+       "t": "Venable",
+       "u": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions"
+      },
+      {
+       "t": "XenoSpectrum",
+       "u": "https://xenospectrum.com/en/us-data-center-ballot-measures-2026/"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-03",
+     "what_ko": "볼더시티(NV), 시 땅의 데이터센터 허용 안 부결(약 71대29)",
+     "grade": 3,
+     "src": [
+      {
+       "t": "News 3 Las Vegas",
+       "u": "https://news3lv.com/news/local/boulder-city-voters-reject-ballot-question-easing-path-for-data-centers"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "",
+     "what_ko": "매디슨 카운티(IL)·미시간 안건 결과 확인"
+    },
+    {
+     "date": "",
+     "what_ko": "2027년: 봄 지방선거에 올라오는 다음 안건"
+    }
+   ]
+  },
+  {
+   "id": "pol-az-tax-exemption",
+   "scope": "AZ",
+   "title_ko": "홉스 주지사, DC 판매세 면제 3년 중단 확보",
+   "status_ko": "시행 중 — 6월 주 예산에 새 면제 신청 3년 중단이 들어갔다(보도). 중단 전에 신청이 몰렸다. 11/3 홉스 주지사가 재선됐고 전력위원회(ACC) 2석은 민주당이 이겼다. 5석이 모두 공화당이었으므로 3대2로 공화당 다수는 유지된다(계산)",
+   "effect": "cost",
+   "applies_to_ko": "애리조나 신규 DC 장비 판매세 면제 — 기존 인증 사업 적용 여부 확인 못함",
+   "timeline": [
+    {
+     "date": "2026-07-14",
+     "what_ko": "KJZZ: 예산에 새 면제 3년 중단 포함, 시행 전 신청 급증",
+     "grade": 3,
+     "src": [
+      {
+       "t": "KJZZ (2026-07-14)",
+       "u": "https://www.kjzz.org/business/2026-07-14/agency-received-flood-of-applications-ahead-of-pause-on-arizona-data-center-tax-breaks"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-06",
+     "what_ko": "전력위원회 2석 민주당(Hill·Pratte) 승리(AP 집계)",
+     "grade": 3,
+     "src": [
+      {
+       "t": "KJZZ (2026-11-06)",
+       "u": "https://www.kjzz.org/elections/2026-11-06/democrats-jonathon-hill-and-clara-pratte-win-seats-on-arizona-corporation-commission-elex"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "",
+     "what_ko": "2027년 1월: 새 전력위원회 구성 — Hill이 주장한 데이터센터 개발 일시 중단 논의"
+    }
+   ]
+  },
+  {
+   "id": "pol-il-tax-exemption",
+   "scope": "IL",
+   "title_ko": "프리츠커 주지사, 더 엄격한 운영기준 입법 전까지 DC 신규 판매세 면제 중단",
+   "status_ko": "중단 유지(2026-12-25 기준). 프리츠커 주지사가 6/5 새 감면 협약을 멈췄고, 11/17 시작된 회기에서 기준을 정하는 법안(POWER Act)이 통과됐다는 자료는 찾지 못했다",
+   "effect": "cost",
+   "applies_to_ko": "일리노이 신규 DC 세금 면제 신청",
+   "timeline": [
+    {
+     "date": "2026-06-05",
+     "what_ko": "프리츠커, 새 데이터센터 감면 협약 체결 중단 지시",
+     "grade": 3,
+     "src": [
+      {
+       "t": "NRDC 보도자료",
+       "u": "https://www.nrdc.org/press-releases/governor-pritzker-pauses-data-center-tax-incentives-outlines-path-forward-consumer"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "",
+     "what_ko": "2027년 1월: 새 주의회 회기의 데이터센터 기준 법안"
+    }
+   ]
+  },
+  {
+   "id": "pol-ga-psc",
+   "scope": "GA",
+   "title_ko": "조지아 PSC — 11/3 선거로 민주당 다수, 데이터센터용 발전 증설 재검토 가능성",
+   "status_ko": "민주당이 2석을 모두 이겨 위원회가 3대2 민주당 다수로 바뀐다(2026-11-03, 비공식 Hubbard 56.2%·Edwards 55.2%). 조지아파워의 데이터센터용 발전 증설과 비용 배분을 다시 볼 수 있다(해석)",
+   "effect": "watch",
+   "applies_to_ko": "조지아파워 DC 공급용 가스·배터리·태양광 증설(자본 160억달러 이상, 수명기간 500억달러 이상 추정). 신규 대형부하 요금·비용 배분",
+   "timeline": [
+    {
+     "date": "2026-11-03",
+     "what_ko": "PSC 2석 민주당 승리 — 3대2로 다수당 교체",
+     "grade": 3,
+     "src": [
+      {
+       "t": "Ballotpedia",
+       "u": "https://news.ballotpedia.org/2026/11/06/incumbent-peter-hubbard-d-and-shelia-edwards-d-defeated-fitz-johnson-r-and-josh-tolbert-r-in-the-election-for-georgia-public-service-commission/"
+      },
+      {
+       "t": "Inside Climate News",
+       "u": "https://insideclimatenews.org/news/04112026/georgia-public-service-commission-democrat-majority/"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "",
+     "what_ko": "2027년 1월: 새 위원회 출범 뒤 증설 승인 재검토·대형부하 요금 안건"
+    },
+    {
+     "date": "",
+     "what_ko": "기존 증설 승인에 대한 소송 진행"
+    }
+   ]
+  },
+  {
+   "id": "pol-us-doe-202c",
+   "scope": "US",
+   "title_ko": "DOE 202(c) 비상명령으로 퇴역 예정 화력 유지(DC 수요 근거 명시)",
+   "status_ko": "계속 연장 중(2026-12-25 기준). 9월 법원 판결 뒤에도 DOE가 세 곳 모두 다시 명령했다 — 미시간 Campbell(2027-02-12까지), 펜실베이니아 Eddystone(2/18까지), 플로리다 Stanton 1호기(2/28까지)",
+   "effect": "support",
+   "applies_to_ko": "직접 DC 규제 아님. PJM·플로리다 공급력 유지로 신규 DC 전력 여유에 간접 영향, 비용은 요금으로 전가 가능",
+   "timeline": [
+    {
+     "date": "2026-11-17",
+     "what_ko": "Campbell 7번째 명령 — 2027-02-12까지(다른 보도는 2/17)",
+     "grade": 3,
+     "src": [
+      {
+       "t": "미시간 법무장관실 (2026-11-17)",
+       "u": "https://www.michigan.gov/ag/news/press-releases/2026/11/17/trump-administration-issues-7th-unlawful-order-over-jh-campbell-plant"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "what_ko": "명령 202-26-52: Eddystone 11/21~2027-02-18 가동 가능 상태 유지",
+     "grade": 1,
+     "src": [
+      {
+       "t": "미국 에너지부",
+       "u": "https://www.energy.gov/documents/202-26-52-eddystone-order"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "what_ko": "명령 202-26-53: Stanton 1호기 12/1~2027-02-28 유지",
+     "grade": 1,
+     "src": [
+      {
+       "t": "미국 에너지부",
+       "u": "https://www.energy.gov/node/4861663"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "2027-02-12",
+     "what_ko": "Campbell 명령 만료 — 다시 연장하는지"
+    },
+    {
+     "date": "2027-02-18",
+     "what_ko": "Eddystone 명령 만료"
+    },
+    {
+     "date": "2027-02-28",
+     "what_ko": "Stanton 1호기 명령 만료"
+    }
+   ]
+  },
+  {
+   "id": "pol-us-ferc-large-load",
+   "scope": "US",
+   "title_ko": "FERC 대형부하 연결: 최종 규칙 대신 6개 RTO/ISO에 이유제시명령(show cause)",
+   "status_ko": "일부 결정(2026-12-17). FERC가 PJM 데이터센터·발전소 같은 부지 연결(코로케이션) 규칙의 4·6월 명령을 유지하고 PJM의 세 번째 이행안을 받아들였다. 6개 지역 전력망 운영기관에 낸 이유제시명령에 대한 판단은 아직 찾지 못했다",
+   "effect": "watch",
+   "applies_to_ko": "PJM·MISO·SPP 등 RTO 지역 20MW 이상 신규 대형부하 연결 절차(ERCOT는 FERC 관할 밖). 비용 전액 부담·감축 가능 부하 우대 방향",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "what_ko": "FERC 명령(EL25-49-003): PJM 코로케이션 규칙 유지, 이행안 수용(효력 2026-04-16)",
+     "grade": 1,
+     "src": [
+      {
+       "t": "FERC",
+       "u": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "",
+     "what_ko": "6개 RTO/ISO 답변에 대한 FERC 판단(일정 미정)"
+    }
+   ]
+  },
+  {
+   "id": "pol-us-pjm-capacity-rbp",
+   "scope": "US",
+   "title_ko": "PJM 용량 부족 — 경매 4회 연속 상한, 데이터센터 쪽에 비용을 먼저 물리는 백스톱 조달 재신청",
+   "status_ko": "백스톱 조달은 다시 신청됐고, 12월 용량경매는 상한에서 끝났다(2026-12-22). PJM은 11/9 새 안(ER27-454)을 냈다 — 입찰 2027-03-01~28, 최대 약 6,800MW, 결과 5/10. 2029/30년 경매는 하루 MW당 337.83달러(상한)로 끝났고 필요한 양보다 16,313MW 모자랐다. PJM은 이르면 2027년 여름 계획 정전 가능성을 경고했다",
+   "effect": "cost",
+   "applies_to_ko": "PJM 지역(VA, PA, OH, IL, MD, WV, NJ 등) DC. 자체 신규 용량 없는 신규 대형부하는 비상시 우선 감축(임시 자원적정성 서비스) 대상, 조달 비용은 DC를 둔 LSE에 우선 배분 원칙",
+   "timeline": [
+    {
+     "date": "2026-11-09",
+     "what_ko": "PJM, 백스톱 조달안 다시 신청(ER27-454) — 최대 약 6,800MW",
+     "grade": 1,
+     "src": [
+      {
+       "t": "PJM Inside Lines",
+       "u": "https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "what_ko": "2029/30년 용량경매: 337.83달러(상한), 131,466MW 확보, 16,313MW 부족, 총 162억 달러",
+     "grade": 1,
+     "src": [
+      {
+       "t": "PJM 보도자료",
+       "u": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "2027-03-01",
+     "what_ko": "(2027년) 백스톱 조달 입찰 시작(FERC 승인 조건)"
+    },
+    {
+     "date": "2027-04-28",
+     "what_ko": "(2027년) 조달 목표량 확정"
+    },
+    {
+     "date": "2027-05-10",
+     "what_ko": "(2027년) 조달 결과 발표"
+    }
+   ]
+  },
+  {
+   "id": "pol-us-federal-permitting",
+   "scope": "US",
+   "title_ko": "연방 DC 인허가 간소화: 행정명령 14318(2025) 시행 + SPEED Act 상원 계류",
+   "status_ko": "EO 14318은 시행 중. SPEED Act는 하원 통과(2025-12-18) 뒤 상원의 새 움직임을 찾지 못했다(2026-12-25 기준)",
+   "effect": "support",
+   "applies_to_ko": "자본 5억달러 이상 또는 100MW 초과 DC 등 '적격 사업'의 연방 허가(NEPA 범주적 제외, FAST-41). 연방 부지·자금이 걸린 사업만 실익, 주·지방 인허가에는 효과 없음",
+   "timeline": [],
+   "next": [
+    {
+     "date": "",
+     "what_ko": "2027년 1월: 새 의회 개회 — 처리되지 않으면 다시 발의해야 함"
+    }
+   ]
+  },
+  {
+   "id": "pol-ok-large-load",
+   "scope": "OK",
+   "title_ko": "오클라호마 — 지하수 냉각 제한(SB 259)과 대형부하 요금",
+   "status_ko": "일부 시행 중(2026-12-25 기준). SB 259의 시행일(11/1)이 지났고, 지하수 허가를 직접 받는 데이터센터는 지하수로 증발냉각을 할 수 없다. OCC는 11/5 전력회사 PSO의 대형부하 요금 등급을 승인했지만 전력 조달 방식은 더 연구하기로 했다(보도 1곳). 75MW 이상 데이터센터 때문에 다른 고객의 요금이 오르지 않게 하는 법도 올해 만들어졌다",
+   "effect": "cost",
+   "applies_to_ko": "오클라호마의 새 데이터센터. 목록에서는 IREN Kiowa(1.6GW, PSO 관할)가 해당 — 냉각 설계·요금 영향은 회사가 밝히지 않음",
+   "timeline": [
+    {
+     "date": "2026-08-06",
+     "what_ko": "SB 259 등 데이터센터 보호법 서명 행사(주 하원 발표)",
+     "grade": 1,
+     "src": [
+      {
+       "t": "오클라호마 하원",
+       "u": "https://www.okhouse.gov/posts/news-20260806_2"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-01",
+     "what_ko": "SB 259 시행일 — 지하수 증발냉각 제한",
+     "grade": 3,
+     "src": [
+      {
+       "t": "News 9",
+       "u": "https://www.news9.com/data-centers-in-oklahoma/what-oklahoma-laws-regulate-data-center-development"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-05",
+     "what_ko": "OCC, PSO 대형부하 요금 등급 승인(명령 761871) — 세부는 추가 연구",
+     "grade": 3,
+     "src": [
+      {
+       "t": "GCN",
+       "u": "https://gcn.com/oklahoma-regulators-approve-pso-rate-hike/23300/"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "2027-01-12",
+     "what_ko": "OCC, 다른 전력회사 OG&E의 대형부하 요금 심의"
+    },
+    {
+     "date": "",
+     "what_ko": "PSO 요금의 전력 조달 방식 결정"
+    }
+   ]
+  },
+  {
+   "id": "pol-va-2027-session",
+   "scope": "VA",
+   "title_ko": "버지니아 — 2027년 의회의 데이터센터 중단·소비세 법안, 라우던 심의 중단",
+   "status_ko": "법안 단계(2026-12-01 보도 기준). 1/13 여는 의회에 환경 허가 1년 중단(SB 850)과 주 전체 중단 제안, kWh당 0.011달러 전력 소비세 제안이 올라 있다. 라우던 카운티는 11/17부터 데이터센터 용도변경 심의를 멈췄다(9/15 소급, 최장 12개월)",
+   "effect": "watch",
+   "applies_to_ko": "버지니아의 새 데이터센터. 라우던은 감독위원회 표결이 필요한 신청(약 33건, 카운티 추정)",
+   "timeline": [
+    {
+     "date": "2026-11-17",
+     "what_ko": "라우던 카운티, 데이터센터·변전소 용도변경 심의 일시 중단",
+     "grade": 3,
+     "src": [
+      {
+       "t": "FOX 5 DC",
+       "u": "https://fox5dc.com/news/loudoun-county-leaders-approve-10-month-pause-data-center-applications"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "what_ko": "2027년 의회에 허가 중단·소비세 법안 예고",
+     "grade": 3,
+     "src": [
+      {
+       "t": "Virginia Mercury (2026-12-01)",
+       "u": "https://virginiamercury.com/2026/12/01/republican-lawmakers-want-to-give-revenue-from-data-center-energy-consumption-tax-back-to-residential-ratepayers/"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "date": "2027-01-13",
+     "what_ko": "버지니아 의회 개회 — SB 850과 소비세 법안"
+    }
+   ]
+  }
+ ],
+ "election_watch": [
+  {
+   "state": "TX",
+   "race_or_measure_ko": "주지사 — 이노호사(D) 당선",
+   "why_ko": "당선인은 데이터센터 승인 중단을 다시 이어가겠다고 공약. 1/19 취임 뒤 명령이 나오는지가 다음 관문",
+   "date": "2026-11-03"
+  },
+  {
+   "state": "PA",
+   "race_or_measure_ko": "주지사 — 민주당이 지킴(샤피로 재선으로 해석)",
+   "why_ko": "전국 집계에서 공화당으로 넘어간 주지사 자리가 없음. 득표율은 확인하지 못함. 25MW 초과 조건 행정명령은 계속 시행 중",
+   "date": "2026-11-03"
+  },
+  {
+   "state": "NY",
+   "race_or_measure_ko": "주지사 — 민주당이 지킴(호컬 재선으로 해석)",
+   "why_ko": "전국 집계 기준, 득표율은 확인하지 못함. 50MW 이상 환경허가 보류 명령은 계속 시행 중",
+   "date": "2026-11-03"
+  },
+  {
+   "state": "OH",
+   "race_or_measure_ko": "주지사 — 액턴(D) 당선, 선버리 25MW 상한 가결",
+   "why_ko": "새 주지사가 중단을 공약(법률사무소 정리). 선버리는 2,809대763(비공식)",
+   "date": "2026-11-03"
+  },
+  {
+   "state": "AZ",
+   "race_or_measure_ko": "주지사 — 홉스(D) 재선, 전력위원회 2석 민주당",
+   "why_ko": "새 세금 면제 3년 중단 유지. 전력위원회는 3대2 공화당 다수(계산)",
+   "date": "2026-11-03"
+  },
+  {
+   "state": "GA",
+   "race_or_measure_ko": "PSC 2석 민주당 승리 — 3대2 다수당 교체",
+   "why_ko": "조지아파워의 데이터센터용 발전 증설·비용 배분 재검토 가능성(해석)",
+   "date": "2026-11-03"
+  },
+  {
+   "state": "IL",
+   "race_or_measure_ko": "주지사 — 민주당이 지킴(프리츠커 재선으로 해석)",
+   "why_ko": "전국 집계 기준. 새 세금 면제 중단 유지. 매디슨 카운티 안건 결과는 확인하지 못함",
+   "date": "2026-11-03"
+  },
+  {
+   "state": "WI",
+   "race_or_measure_ko": "주지사 — 크롤리(D) 당선",
+   "why_ko": "중단 공약 주로 분류한 정리가 있으나, 전면 중단에는 반대하고 심사 강화를 말했다는 보도와 엇갈림. Janesville 안건은 62.8% 찬성",
+   "date": "2026-11-03"
+  },
+  {
+   "state": "KS",
+   "race_or_measure_ko": "Emporia 4,346대2,891 가결, El Dorado 가결",
+   "why_ko": "10년 고영향 데이터센터 금지안 등 가장 강한 제한",
+   "date": "2026-11-03"
+  },
+  {
+   "state": "FL",
+   "race_or_measure_ko": "Edgewater 헌장 개정(새 데이터센터 금지) 가결",
+   "why_ko": "목록의 플로리다 사업과 위치가 같은지는 확인되지 않음",
+   "date": "2026-11-03"
+  },
+  {
+   "state": "MI",
+   "race_or_measure_ko": "주지사 — 벤슨(D) 당선, 지방 안건 결과는 못 찾음",
+   "why_ko": "새 주지사가 중단을 공약(법률사무소 정리)",
+   "date": "2026-11-03"
+  },
+  {
+   "state": "NV",
+   "race_or_measure_ko": "볼더시티, 시 땅의 데이터센터 허용 안 부결(약 71대29)",
+   "why_ko": "목록의 네바다 2건(리노 인근)과는 다른 지역",
+   "date": "2026-11-03"
+  },
+  {
+   "state": "NM",
+   "race_or_measure_ko": "주지사 — 할랜드(D) 당선",
+   "why_ko": "취임 첫날 중단 행정명령 공약 — Project Jupiter에 걸리는지 확인 필요",
+   "date": "2026-11-03"
+  }
+ ]
+}

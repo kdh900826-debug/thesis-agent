@@ -1728,7 +1728,7 @@ let dcF = "all", dcState = "all";
 function renderDC() {{
  const D = DATA.dc, el = document.getElementById("dc");
  if (!D) {{ el.innerHTML = `<div class="card empty">Top 90 원장이 없습니다 (state/dc_top90.json).</div>`; return; }}
- const srcs = s => (s||[]).map(x => `<a href="${{esc(x.u)}}" target="_blank" rel="noopener">${{esc(x.t)}}</a>`).join("");
+ const srcs = s => (s||[]).map(x => x.u ? `<a href="${{esc(x.u)}}" target="_blank" rel="noopener">${{esc(x.t)}}</a>` : `<span>${{esc(x.t)}}</span> `).join("");
  const gw = v => `${{(+v).toFixed(1)}}GW`;
  const mdd = s => s ? esc(String(s).slice(5).replace("-","/")) : "";
  const tks = a => (a||[]).map(t => SELF.has(t) ? tkSpan(t) : `<span class="t">${{esc(t)}}</span>`).join(" ");
@@ -1762,7 +1762,7 @@ function renderDC() {{
    <td class="stx small">${{(p.timeline||[]).slice(-4).map(t => `<div>${{mdd(t.date)}} ${{esc(t.what)}} ${{t.grade>=3?'<span class="t rumor">2차 보도</span>':""}}</div>`).join("")}}<div class="src">${{srcs((p.timeline||[]).flatMap(t => t.src||[]).slice(-3))}}</div></td>
    <td class="stx small">${{(p.next||[]).map(n => `<div>${{n.date?mdd(n.date)+" ":""}}${{esc(n.what)}}</div>`).join("")}}</td></tr>`).join("");
  const polT = `<div class="tblwrap"><table class="xt dc"><thead><tr><th>범위</th><th>무엇이 정해졌나 · 지금 상태</th><th>최근 경과</th><th>다음에 볼 것</th></tr></thead><tbody>${{pol||'<tr><td colspan="4">정리된 정책이 없습니다.</td></tr>'}}</tbody></table></div>
-  ${{(D.elections||[]).length?`<div class="sec"><div class="sec-h">11/3 중간선거에서 볼 것</div><ul class="detail">${{D.elections.map(x => `<li><b>${{esc(x.state)}}</b> ${{esc(x.what)}} — ${{esc(x.why||"")}}</li>`).join("")}}</ul></div>`:""}}`;
+  ${{(D.elections||[]).length?`<div class="sec"><div class="sec-h">11/3 중간선거 결과와 앞으로 볼 것</div><ul class="detail">${{D.elections.map(x => `<li><b>${{esc(x.state)}}</b> ${{esc(x.what)}} — ${{esc(x.why||"")}}</li>`).join("")}}</ul></div>`:""}}`;
  // ⑤ 전체 목록
  const states = [...new Set(D.projects.map(p => p.state))].sort();
  const keep = p => (dcState==="all" || p.state===dcState) && (dcF==="all" || (dcF==="self" && (p.tickers||[]).some(t => SELF.has(t)))

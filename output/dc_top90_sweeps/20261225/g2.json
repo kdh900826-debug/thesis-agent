@@ -1,0 +1,691 @@
+{
+ "group": "g2",
+ "checked_at": "2026-12-25",
+ "window": [
+  "2026-10-30",
+  "2026-12-25"
+ ],
+ "projects": [
+  {
+   "id": "p16",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 10/13 합의안 거부·허가 이의신청 기각 뒤 새 소식을 찾지 못함. TCEQ 인허가 중단은 11/17에 풀렸지만 이 사업의 대기허가 신청은 확인되지 않았고, 12/10 ERCOT 감사 탈락 명단은 비공개라 해당 여부를 알 수 없다. 후드 카운티 소송 제기 보도는 없다.",
+   "holds": [
+    "후드 카운티 부지 내 허가 신청 이의신청 기각(2026-10-13)"
+   ],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "10주 넘게 사업 고유의 새 소식 없음",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "Sailfish가 후드 카운티를 상대로 소송을 냈는지",
+      "a": "찾지 못함(12/25 기준)"
+     },
+     {
+      "q": "기각된 '부지 내 허가'가 어떤 허가인지",
+      "a": "아직 — TPR 원문에 종류 없음"
+     },
+     {
+      "q": "자가 가스발전 TCEQ 대기허가 신청 여부와 9/21 동결 적용",
+      "a": "신청 확인 못함. 동결 자체는 11/17 해제"
+     }
+    ],
+    "close": true,
+    "close_why": "4주 넘게 새 소식 없음 — 잠잠 (소송이 제기된 것이 확인되지 않음)"
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "7월 후드 카운티 판사의 소송 기각(KERA 7/20)은 Project Red·Yellow 건이며 이 사업이 아님."
+   ]
+  },
+  {
+   "id": "p17",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "C",
+   "stage_now": "C",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 8/26 핀알 카운티 4대1 부결 이후 재신청·소송·엘로이 편입 소식을 찾지 못함.",
+   "holds": [
+    "카운티 용도변경 부결(2026-08-26)"
+   ],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "재신청·소송·편입 추진 여부",
+      "a": "찾지 못함. 부결 직후 '더 작은 사업' 언급만 있음"
+     },
+     {
+      "q": "카운티 데이터센터 전용 조례",
+      "a": "찾지 못함"
+     },
+     {
+      "q": "카운티 공식 회의록 표결 확인",
+      "a": "회의록은 열지 못함. 4대1은 여러 매체 일치"
+     }
+    ],
+    "close": true,
+    "close_why": "4주 넘게 새 소식 없음 — 잠잠"
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "azfamily 9/7자 '4대1 부결' 기사는 3,300에이커 Vermaland 부지 — 8/26 부결의 후속 게재로 보임(해석, 표결일 미기재)"
+   ]
+  },
+  {
+   "id": "p18",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-16 루이지애나 공공서비스위원회(LPSC)가 4대1로 엔터지 가스발전소 7기(약 5.3GW)를 승인했다(보도). 2단계 부지의 공사 진척과 자금 조달 구조는 새로 확인된 것이 없다. 위원회가 소환장을 무효로 한 결정에 대한 법원 항소는 진행 중이다.",
+   "holds": [
+    "LPSC 소환장 무효화 결정에 대한 19번째 사법지구 법원 항소 진행 중"
+   ],
+   "events": [
+    {
+     "date": "2026-12-16",
+     "kind": "전력",
+     "title_ko": "LPSC, 메타 2단계용 엔터지 가스발전소 7기(약 5.3GW) 4대1 승인",
+     "detail_ko": [
+      "약 160억 달러 규모(Project Evest)로 배터리 3건·변전소·송전선 250마일 이상이 포함된다. 메타는 연계 설비에 40억 달러 넘게 낸다고 보도됐다.",
+      "반대표는 Davante Lewis 위원 1명. 계약 기간 20년 중 해지 시 좌초 비용 위험(38.5억 달러)을 지적했다. 착공·가동 일정은 기사에 없다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Utility Dive (2026-12-17)",
+       "u": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/"
+      },
+      {
+       "t": "WAFB (2026-12-16)",
+       "u": "https://wafb.com/2026/12/16/louisiana-public-service-commission-votes-4-1-approve-gas-plants-richland-parish-data-center/"
+      },
+      {
+       "t": "Earthjustice 보도자료(2026-12-16, 반대 측)",
+       "u": "https://earthjustice.org/press/2026/louisiana-public-service-commission-approves-7-more-gas-plants-for-meta-data-center-leaving-louisianans-to-bear-the-consequences"
+      }
+     ]
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "발전소 승인 뒤 불복 절차와 착공 추적",
+    "questions": [
+     "LPSC 12/16 승인에 대한 재심 요청·법원 소송이 나오는지",
+     "19번째 사법지구 법원의 소환장 항소 결과",
+     "발전소 7기와 2단계 부지의 실제 착공·자금 조달 구조 발표 여부"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "LPSC 7기 표결이 11/18인지 12월인지",
+      "a": "12/16에 4대1 승인"
+     },
+     {
+      "q": "소환장 항소 결과",
+      "a": "아직"
+     },
+     {
+      "q": "2단계 착공·자금 구조",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "META",
+    "ETR"
+   ],
+   "data_issues": [
+    "표결일이 11/18과 12월로 엇갈렸던 것은 12/16 표결로 정리됨.",
+    "Earthjustice 자료에 토지 소유주의 가처분 신청과 Sierra Club의 재심 요청이 언급되나 어느 결정에 대한 것인지는 확인하지 못함."
+   ]
+  },
+  {
+   "id": "p19",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "2",
+   "stage_now": "2",
+   "stage_candidate": "X",
+   "status_ko": "2026-07-29 보도에서 주 개발기관 MIDA는 주민투표 절차를 이유로 Stratos 업무가 '멈춤' 상태라고 했고, 개발사는 멈추지 않았다고 반박했다. 8월 이후 허가 신청·자금·임차인 발표는 찾지 못함.",
+   "holds": [
+    "MIDA 업무 일시 정지(주민투표 절차, 2026-07-29 보도)",
+    "대기허가 신청 미제출(5월 기준)"
+   ],
+   "events": [
+    {
+     "date": "2026-07-29",
+     "kind": "인허가",
+     "title_ko": "MIDA '주민투표 절차 중이라 업무 멈춤' — 개발사는 '전속력 진행' 반박",
+     "detail_ko": [
+      "뒤늦게 확인. MIDA 대변인은 앞에 올라온 안건이 없고 주민투표 절차를 존중해 멈췄다고 했고, 이사 1명은 허가 발급까지 한참 남았다고 말했다.",
+      "O'Leary 측은 전력·설계 사전 개발을 계속한다고 했다. 8월 말 용수 허가 신청, 사업 구역 축소 협의를 예고했으나 실행 여부는 확인 못함."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Salt Lake Tribune (2026-07-29)",
+       "u": "https://sltrib.com/news/2026/07/29/oleary-box-elder-county-data"
+      }
+     ]
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "주민투표 분쟁과 MIDA 정지 여부, X 후보 판단",
+    "questions": [
+     "Box Elder 주민투표 청구의 결과(법원·카운티)",
+     "MIDA 업무 재개 또는 사업 구역 축소 여부",
+     "대기·용수 허가 신청 제출 여부"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "단계 2 → X 후보를 확인할 자료",
+      "a": "7/29 Salt Lake Tribune의 MIDA 정지 보도 1건 추가. 개발사는 반박 — 후보로만 둠"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  },
+  {
+   "id": "p20",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 육군공병대·DEQ 습지 허가 결정 보도를 찾지 못함. 신청 접수 단계가 마지막 확인 사실이다.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "MSFT"
+   ],
+   "data_issues": []
+  },
+  {
+   "id": "p21",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "X",
+   "stage_now": "X",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 이 이름의 신청·승인 등 새 사실을 찾지 못함. 자료는 추적 사이트뿐이다.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "추적 사이트 Aterio가 'St. Lawrence Infrastructure Building 1·14'를 매세나로 표기 — 1차 자료 없음"
+   ]
+  },
+  {
+   "id": "p22",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "2",
+   "stage_now": "2",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 11/16 점검 이후 새 소식을 찾지 못함. 데이터센터 건물 착공을 확인하는 회사·정부 자료는 여전히 없다.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "건물 착공 미확인",
+    "questions": [
+     "구글 Project Tembo 건물 착공이 회사·카운티 자료로 확인되는지",
+     "Black Hills 계약 대상과 같은 캠퍼스인지",
+     "사무지원시설 조건부사용허가 결과(카운티 회의록)"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "Black Hills 계약 대상 동일성",
+      "a": "아직(해석 단계)"
+     },
+     {
+      "q": "단계 2 → 1 확인",
+      "a": "아직"
+     },
+     {
+      "q": "조건부사용허가 회의록",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "GOOGL",
+    "BKH"
+   ],
+   "data_issues": []
+  },
+  {
+   "id": "p23",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": "2",
+   "status_ko": "2026-12-16 TCEQ가 셰브런 Kilby 가스발전소(약 2.67GW) 대기허가를 승인했다. 착공 전이며, 셰브런이 연말까지 예고한 최종투자결정(FID) 발표는 12/25 검색에서 찾지 못했다.",
+   "holds": [
+    "최종투자결정(FID) 미발표",
+    "텍사스 새 주지사(2027-01 취임)의 승인 중단 공약(보도)"
+   ],
+   "events": [
+    {
+     "date": "2026-12-16",
+     "kind": "인허가",
+     "title_ko": "TCEQ, 셰브런 Kilby 발전소 대기허가 승인",
+     "detail_ko": [
+      "MS 페코스 데이터센터에 20년간 전력을 댈 발전소의 대기허가 여러 건이 위원회에서 승인됐다. 민주당 주의원 10여 명은 반대했고 리브스 카운티 선출직 일부는 지지했다.",
+      "착공은 하지 않았고 2028년 첫 전력·2031년 전체 가동 목표라고 보도됐다. 승인 대상은 데이터센터 건물이 아니라 발전소다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Transport Topics (블룸버그, 2026-12)",
+       "u": "https://www.ttnews.com/articles/texas-chevron-gas-plant-microsoft"
+      },
+      {
+       "t": "RBN Energy",
+       "u": "https://rbnenergy.com/daily-posts/analyst-insight/texas-regulators-ok-emissions-permits-chevrons-project-kilby"
+      }
+     ]
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "발전소 허가 승인 뒤 FID·착공이 남음",
+    "questions": [
+     "셰브런이 FID를 발표하는지, 2027년으로 미루는지",
+     "Kilby 시공계약 체결·착공 여부",
+     "MS 데이터센터 건물 쪽 허가·착공 자료가 나오는지"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "연말까지 FID 발표 또는 연기 공식화",
+      "a": "12/25까지 둘 다 찾지 못함"
+     },
+     {
+      "q": "TCEQ 동결 해제와 Kilby 대기허가",
+      "a": "11/17 심사 재개, 12/16 승인"
+     },
+     {
+      "q": "시공계약·본공사",
+      "a": "착공 전(보도)"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "MSFT",
+    "CVX"
+   ],
+   "data_issues": [
+    "'착공 임박' 후보의 근거는 발전소 대기허가뿐이고, 데이터센터 건물 인허가와 최종투자결정은 확인되지 않음."
+   ]
+  },
+  {
+   "id": "p24",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 Virginia Highlands 자체의 착공·승인 새 소식을 찾지 못함.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "NV Energy가 2026-07 Tract를 상대로 전력 공급 중재 관련 소송(Washoe 지방법원)을 냈으나 대상은 Peru Shelf·South Valley 사업이며 이 프로젝트가 아님(Nevada Independent)",
+    "추적 사이트 Baxtel: 2026-10 NV Energy가 남쪽 필지에 송전 통행권을 등기했다고 표기 — 미확인",
+    "위치 표기 'Story County'는 Storey County의 오기."
+   ]
+  },
+  {
+   "id": "p25",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 임대계약 서명 보도는 없다. 추적 사이트 Baxtel만 11월에 육군이 부지 환경검토를 시작했고 임대 조건은 미정이라고 적는다.",
+   "holds": [],
+   "events": [
+    {
+     "date": "2026-11",
+     "kind": "인허가",
+     "title_ko": "육군, Fort Bliss 데이터센터 부지 환경검토 시작 — 임대는 협상 중(추적 사이트 1곳)",
+     "detail_ko": [
+      "Baxtel 페이지가 시점을 2026년 11월로만 적었고, 공식 문서 링크는 없다.",
+      "같은 페이지는 El Paso Electric 연구 대기열에 Fort Bliss 대형부하 요청 2건(10월)도 적었다."
+     ],
+     "grade": 4,
+     "src": [
+      {
+       "t": "Baxtel Carlyle Fort Bliss",
+       "u": "https://baxtel.com/data-center/carlyle-fort-bliss"
+      }
+     ]
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "임대 서명·환경검토 공식 문서 미확인",
+    "questions": [
+     "육군·칼라일 임대계약 서명 여부",
+     "NEPA 환경평가 초안·의견수렴 공고(공식)",
+     "자가발전 방식과 TCEQ 대기허가 신청"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "임대 서명",
+      "a": "아직"
+     },
+     {
+      "q": "NEPA 검토 시작",
+      "a": "추적 사이트만 '11월 시작' — 공식 확인 안 됨"
+     },
+     {
+      "q": "자가발전·대기허가",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "CG"
+   ],
+   "data_issues": []
+  },
+  {
+   "id": "p26",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "2",
+   "stage_now": "2",
+   "stage_candidate": "1",
+   "status_ko": "2026-12-25 기준 10/30 점검 이후 새 소식을 찾지 못함. 카운티 페이지는 이번에 접속이 막혀(403) 갱신 여부를 확인하지 못했다.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "기반시설 공사만 확인, 건물 착공 미확인",
+    "questions": [
+     "건물 부지계획 승인 여부(카운티 eTRAKiT)",
+     "Slayden 변전소 승인·공사 시작 여부",
+     "'공사 진행 중'을 뒷받침하는 두 번째 출처"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "건물 부지계획",
+      "a": "확인 못함"
+     },
+     {
+      "q": "변전소 공사·임시 전력",
+      "a": "확인 못함"
+     },
+     {
+      "q": "단계 2 → 1 확인",
+      "a": "아직"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "D"
+   ],
+   "data_issues": []
+  },
+  {
+   "id": "p27",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 주민 소송의 판결·금지명령이나 착공 확인 자료를 찾지 못함.",
+   "holds": [
+    "주민 소송(시의회 승인 절차 위법 주장) 결과 미확인"
+   ],
+   "events": [],
+   "followup": {
+    "needed": true,
+    "why": "소송 결론이 남아 있어 유지",
+    "questions": [
+     "레이크 카운티 소송 판결·기각 여부",
+     "부지 정지·착공 시작 여부",
+     "단계 3 → 2를 확인할 회사·카운티 자료"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "단계 3 → 2 확인",
+      "a": "아직"
+     },
+     {
+      "q": "소송 결과",
+      "a": "찾지 못함"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "AMZN",
+    "NI"
+   ],
+   "data_issues": []
+  },
+  {
+   "id": "p28",
+   "searched": true,
+   "found_update": true,
+   "stage_base": "1",
+   "stage_now": "1",
+   "stage_candidate": null,
+   "status_ko": "2026-12-17 FERC가 가스관(약 17.7마일) 건설을 승인했다. 발전용 대기허가는 아직 없고, 12/7 공개 심리는 11/5에 취소돼 새 날짜가 정해지지 않았다. 데이터센터는 공사 중이라고 보도됐다(12/17).",
+   "holds": [
+    "NMED 대기허가 미발급(심리 연기, 새 날짜·결정 기한 없음)",
+    "카운티 승인 관련 소송(10/30 기준, 이후 결과 미확인)",
+    "주 소유지 통과는 거부 상태(우회 경로로 FERC 승인)"
+   ],
+   "events": [
+    {
+     "date": "2026-10-27",
+     "kind": "인허가",
+     "title_ko": "심리관, 수정 대기허가 신청 기각 요청을 거부",
+     "detail_ko": [
+      "James Browning 심리관이 New Energy Economy의 기각 신청을 받아들이지 않았다. 당시에는 12/7 심리를 유지한다고 보도됐다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Albuquerque Journal (2026-10-27)",
+       "u": "https://www.abqjournal.com/business/hearing-officer-rejects-bid-to-toss-revised-project-jupiter-air-permit/3150570"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-05",
+     "kind": "인허가",
+     "title_ko": "12/7 대기허가 공개 심리 취소 — 새 날짜 미정",
+     "detail_ko": [
+      "주 환경부(NMED)와 신청사(Yucca Growth)가 수정안 기술 검토와 공고에 시간이 더 필요하다고 요청했고 심리관이 받아들였다.",
+      "11/23 결정 기한은 양측이 포기했고 새 기한은 없다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Albuquerque Journal (2026-11-06)",
+       "u": "https://www.abqjournal.com/news/project-jupiter-air-permit-faces-new-delay/3157572"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "전력",
+     "title_ko": "FERC, Project Jupiter용 가스관 건설 승인(5대0)",
+     "detail_ko": [
+      "Transwestern이 짓는 약 17.7마일 관이며 Oracle 자회사가 17년간 용량 전부를 쓴다. 연료전지 발전은 2.4GW이고 사업 측은 1.6GW 사용을 약속했다고 보도됐다.",
+      "발전 설비의 주 대기허가는 별도로 남아 있다. 1월 취임하는 새 공유지청장 당선인은 주 소유지 통과를 검토하겠다고 말한 것으로 보도됐다."
+     ],
+     "grade": 3,
+     "src": [
+      {
+       "t": "Albuquerque Journal (2026-12-17)",
+       "u": "https://www.abqjournal.com/business/feds-approve-pipeline-to-fuel-project-jupiter-data-center/3183295"
+      },
+      {
+       "t": "stockanalysis 뉴스",
+       "u": "https://stockanalysis.com/news/ferc-approves-oracle-openai-new-mexico-pipeline/"
+      }
+     ]
+    }
+   ],
+   "followup": {
+    "needed": true,
+    "why": "대기허가 심리 재지정과 새 주지사 방침이 다음 결정",
+    "questions": [
+     "NMED 대기허가 심리 새 날짜가 정해지는지",
+     "Haaland 새 주지사(2027-01 취임)의 데이터센터 행정명령·모라토리엄 여부",
+     "FERC 승인에 대한 재심 요청·소송과 가스관 착공(가동 목표 2027-02 보도)"
+    ],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "10/26 기각신청 심리 결과",
+      "a": "10/27 보도: 기각 요청 거부"
+     },
+     {
+      "q": "11/23 결정 기한·12월 심리",
+      "a": "기한 포기, 12/7 심리 취소·새 날짜 미정"
+     },
+     {
+      "q": "가스관 경로와 공사",
+      "a": "FERC가 우회 경로 승인(12/17). 데이터센터는 공사 중 보도"
+     }
+    ],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [
+    "ORCL"
+   ],
+   "data_issues": [
+    "새 주지사 Haaland가 취임 첫날 데이터센터 중단 행정명령을 내겠다고 공약했다는 내용은 법률사무소 정리 자료(12월) 기준이며, 명령문은 아직 없음.",
+    "가스관 가동이 2027년 2월로 늦어진다는 보도는 검색 요약 기준(원문은 열지 못함)."
+   ]
+  },
+  {
+   "id": "p29",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 GWV 용도변경 표결 결과나 2026년 진척을 찾지 못함.",
+   "holds": [],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [],
+    "close": false,
+    "close_why": ""
+   },
+   "tickers_touched": [],
+   "data_issues": [
+    "스태퍼드 King's Highway 1,400에이커·37동 사업(계획위원회 4대3 거부 권고, FOX 5 11/19)은 이 사업과 다른 것으로 보임(해석)."
+   ]
+  },
+  {
+   "id": "p30",
+   "searched": true,
+   "found_update": false,
+   "stage_base": "3",
+   "stage_now": "3",
+   "stage_candidate": null,
+   "status_ko": "2026-12-25 기준 하링겐 모라토리엄 연장안의 최종 표결 결과와 카운티 정식 신청 소식을 찾지 못함. TCEQ 인허가 중단은 11/17에 풀렸다. 120일(5월)+60일 연장을 합쳐도 11월 말 무렵 끝나는 일정이다(계산에 따른 해석).",
+   "holds": [
+    "텍사스 새 주지사(2027-01 취임)의 승인 중단 공약(보도)"
+   ],
+   "events": [],
+   "followup": {
+    "needed": false,
+    "why": "",
+    "questions": [],
+    "next_check": "2027-01-25",
+    "answered": [
+     {
+      "q": "단계 3 → X 확인",
+      "a": "아니오 — 요건 자료 없음"
+     },
+     {
+      "q": "모라토리엄 연장안 2차 표결",
+      "a": "찾지 못함"
+     }
+    ],
+    "close": true,
+    "close_why": "4주 넘게 새 소식 없음 — 잠잠 (정식 신청·표결 보도가 나오면 다시 열기)"
+   },
+   "tickers_touched": [],
+   "data_issues": []
+  }
+ ]
+}
